@@ -68233,5 +68233,373 @@
         "periodo_hasta": "2026-11-27 17:20:52",
         "total_sismos_nuevos": 0,
         "sismos": []
+    },
+    {
+        "fecha_consulta": "2026-11-28 15:56:30",
+        "periodo_desde": "2026-11-27 17:20:52",
+        "periodo_hasta": "2026-11-28 15:56:30",
+        "total_sismos_nuevos": 40,
+        "sismos": [
+            {
+                "id": "nc75470816",
+                "magnitud": 2.98,
+                "lugar": "16 km NNW of Hetch Hetchy Reservoir, CA",
+                "fecha_evento": "2026-11-28 13:24:18",
+                "latitud": 38.0901679992676,
+                "longitud": -119.827003479004,
+                "profundidad_km": 5.26000022888184
+            },
+            {
+                "id": "us6000ue3p",
+                "magnitud": 6.7,
+                "lugar": "62 km NNW of Yelizovo, Russia",
+                "fecha_evento": "2026-11-28 13:15:06",
+                "latitud": 53.7187,
+                "longitud": 158.0792,
+                "profundidad_km": 188.422
+            },
+            {
+                "id": "us6000ue3e",
+                "magnitud": 3.3,
+                "lugar": "282 km ESE of Chiniak, Alaska",
+                "fecha_evento": "2026-11-28 11:10:50",
+                "latitud": 56.6557,
+                "longitud": -147.9649,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ue3f",
+                "magnitud": 4.7,
+                "lugar": "46 km S of Tobelo, Indonesia",
+                "fecha_evento": "2026-11-28 11:07:21",
+                "latitud": 1.3146,
+                "longitud": 127.9534,
+                "profundidad_km": 161.068
+            },
+            {
+                "id": "us6000ue3d",
+                "magnitud": 2.5,
+                "lugar": "30 km WNW of Jeffrey City, Wyoming",
+                "fecha_evento": "2026-11-28 10:53:26",
+                "latitud": 42.5833,
+                "longitud": -108.1827,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us6000ue32",
+                "magnitud": 4.6,
+                "lugar": "132 km E of Neiafu, Tonga",
+                "fecha_evento": "2026-11-28 09:16:40",
+                "latitud": -18.5231,
+                "longitud": -172.7339,
+                "profundidad_km": 10
+            },
+            {
+                "id": "tx2026xkgoex",
+                "magnitud": 3,
+                "lugar": "15 km SSE of Pearsall, Texas",
+                "fecha_evento": "2026-11-28 08:38:33",
+                "latitud": 28.763,
+                "longitud": -99.036,
+                "profundidad_km": 7.913
+            },
+            {
+                "id": "us6000ue2z",
+                "magnitud": 4.5,
+                "lugar": "154 km WSW of Banda Aceh, Indonesia",
+                "fecha_evento": "2026-11-28 08:30:38",
+                "latitud": 4.7979,
+                "longitud": 94.1555,
+                "profundidad_km": 33.891
+            },
+            {
+                "id": "us6000ue2m",
+                "magnitud": 2.7,
+                "lugar": "34 km SE of Malaga, New Mexico",
+                "fecha_evento": "2026-11-28 07:10:48",
+                "latitud": 31.9967,
+                "longitud": -103.8251,
+                "profundidad_km": 8.254
+            },
+            {
+                "id": "uu80166341",
+                "magnitud": 2.47,
+                "lugar": "14 km NE of Milford, Utah",
+                "fecha_evento": "2026-11-28 06:29:20",
+                "latitud": 38.5083333333333,
+                "longitud": -112.914,
+                "profundidad_km": 2.26
+            },
+            {
+                "id": "aka2026xnvqjt",
+                "magnitud": 4,
+                "lugar": "10 km WSW of Point MacKenzie, Alaska",
+                "fecha_evento": "2026-11-28 06:11:42",
+                "latitud": 61.333,
+                "longitud": -150.163,
+                "profundidad_km": 39.5
+            },
+            {
+                "id": "hv75077417",
+                "magnitud": 3.25,
+                "lugar": "17 km WNW of Hāwī, Hawaii",
+                "fecha_evento": "2026-11-28 05:57:06",
+                "latitud": 20.3251666666667,
+                "longitud": -155.980333333333,
+                "profundidad_km": 31.39
+            },
+            {
+                "id": "aka2026xnubpo",
+                "magnitud": 2.8,
+                "lugar": "167 km SSW of Akhiok, Alaska",
+                "fecha_evento": "2026-11-28 05:24:12",
+                "latitud": 55.573,
+                "longitud": -155.284,
+                "profundidad_km": 73.3
+            },
+            {
+                "id": "hv75077382",
+                "magnitud": 2.49,
+                "lugar": "14 km NNW of Puako, Hawaii",
+                "fecha_evento": "2026-11-28 04:33:37",
+                "latitud": 20.095832824707,
+                "longitud": -155.874160766602,
+                "profundidad_km": 23.4099998474121
+            },
+            {
+                "id": "aka2026xnqusk",
+                "magnitud": 2.8,
+                "lugar": "22 km NNE of Susitna North, Alaska",
+                "fecha_evento": "2026-11-28 03:46:46",
+                "latitud": 62.338,
+                "longitud": -149.644,
+                "profundidad_km": 56.3
+            },
+            {
+                "id": "nc75470411",
+                "magnitud": 3.24,
+                "lugar": "10 km SSW of San Lucas, CA",
+                "fecha_evento": "2026-11-28 03:33:28",
+                "latitud": 36.0408325195312,
+                "longitud": -121.045669555664,
+                "profundidad_km": 8.1899995803833
+            },
+            {
+                "id": "us6000ue1p",
+                "magnitud": 4.2,
+                "lugar": "216 km NNW of Kuril’sk, Russia",
+                "fecha_evento": "2026-11-28 03:08:28",
+                "latitud": 47.0585,
+                "longitud": 146.9156,
+                "profundidad_km": 357.811
+            },
+            {
+                "id": "aka2026xnpfep",
+                "magnitud": 3.1,
+                "lugar": "207 km SE of Chiniak, Alaska",
+                "fecha_evento": "2026-11-28 02:59:07",
+                "latitud": 56.395,
+                "longitud": -149.692,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ue1k",
+                "magnitud": 4.6,
+                "lugar": "26 km NNW of Cuya, Chile",
+                "fecha_evento": "2026-11-28 02:55:35",
+                "latitud": -18.945,
+                "longitud": -70.2869,
+                "profundidad_km": 78.805
+            },
+            {
+                "id": "us6000ue1h",
+                "magnitud": 5.2,
+                "lugar": "93 km W of San Antonio de los Cobres, Argentina",
+                "fecha_evento": "2026-11-28 02:25:05",
+                "latitud": -24.299,
+                "longitud": -67.2363,
+                "profundidad_km": 174.617
+            },
+            {
+                "id": "nc75470356",
+                "magnitud": 2.48,
+                "lugar": "2 km NNE of The Geysers, CA",
+                "fecha_evento": "2026-11-28 01:42:28",
+                "latitud": 38.7933349609375,
+                "longitud": -122.751831054688,
+                "profundidad_km": 0.879999995231628
+            },
+            {
+                "id": "us6000ue1d",
+                "magnitud": 4.7,
+                "lugar": "130 km NE of Bitung, Indonesia",
+                "fecha_evento": "2026-11-28 01:36:46",
+                "latitud": 2.2665,
+                "longitud": 125.9667,
+                "profundidad_km": 55.237
+            },
+            {
+                "id": "us6000ue1b",
+                "magnitud": 5.1,
+                "lugar": "73 km NNW of Phôngsali, Laos",
+                "fecha_evento": "2026-11-28 01:17:42",
+                "latitud": 22.2546,
+                "longitud": 101.7463,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ue1a",
+                "magnitud": 4.8,
+                "lugar": "167 km N of Hicks Bay, New Zealand",
+                "fecha_evento": "2026-11-28 01:08:45",
+                "latitud": -36.0927,
+                "longitud": 178.3785,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ue12",
+                "magnitud": 4.4,
+                "lugar": "Volcano Islands, Japan region",
+                "fecha_evento": "2026-11-28 00:20:19",
+                "latitud": 22.0658,
+                "longitud": 142.7746,
+                "profundidad_km": 295.053
+            },
+            {
+                "id": "pr71540248",
+                "magnitud": 3.16,
+                "lugar": "69 km N of Tierras Nuevas Poniente, Puerto Rico",
+                "fecha_evento": "2026-11-28 00:06:03",
+                "latitud": 19.091,
+                "longitud": -66.4423333333333,
+                "profundidad_km": 23.38
+            },
+            {
+                "id": "tx2026xjpkqg",
+                "magnitud": 3.1,
+                "lugar": "17 km S of Nixon, Texas",
+                "fecha_evento": "2026-11-28 00:01:29",
+                "latitud": 29.111,
+                "longitud": -97.769,
+                "profundidad_km": 6.8255
+            },
+            {
+                "id": "aka2026xnjflg",
+                "magnitud": 2.7,
+                "lugar": "51 km NE of Pedro Bay, Alaska",
+                "fecha_evento": "2026-11-27 23:59:10",
+                "latitud": 60.085,
+                "longitud": -153.395,
+                "profundidad_km": 167.1
+            },
+            {
+                "id": "nc75470306",
+                "magnitud": 2.48,
+                "lugar": "6 km NW of Pinnacles, CA",
+                "fecha_evento": "2026-11-27 23:53:21",
+                "latitud": 36.5678329467773,
+                "longitud": -121.186668395996,
+                "profundidad_km": 5.26999998092651
+            },
+            {
+                "id": "nc75470301",
+                "magnitud": 2.58,
+                "lugar": "6 km NW of Pinnacles, CA",
+                "fecha_evento": "2026-11-27 23:49:54",
+                "latitud": 36.5658340454102,
+                "longitud": -121.189331054688,
+                "profundidad_km": 5.30000019073486
+            },
+            {
+                "id": "us6000ue0r",
+                "magnitud": 4,
+                "lugar": "51 km SW of Gorontalo, Indonesia",
+                "fecha_evento": "2026-11-27 23:41:53",
+                "latitud": 0.2415,
+                "longitud": 122.7,
+                "profundidad_km": 316.637
+            },
+            {
+                "id": "us6000ue0m",
+                "magnitud": 3.3,
+                "lugar": "19 km SSW of Pinehill, New Mexico",
+                "fecha_evento": "2026-11-27 23:01:33",
+                "latitud": 34.855,
+                "longitud": -108.5239,
+                "profundidad_km": 5
+            },
+            {
+                "id": "aka2026xnhclh",
+                "magnitud": 2.9,
+                "lugar": "23 km N of Fishhook, Alaska",
+                "fecha_evento": "2026-11-27 22:55:46",
+                "latitud": 61.959,
+                "longitud": -149.23,
+                "profundidad_km": 15.1
+            },
+            {
+                "id": "nn00927525",
+                "magnitud": 3.51,
+                "lugar": "21 km SSW of Silver Peak, Nevada",
+                "fecha_evento": "2026-11-27 22:27:55",
+                "latitud": 37.563,
+                "longitud": -117.6843,
+                "profundidad_km": 4.0396
+            },
+            {
+                "id": "us6000ue09",
+                "magnitud": 2.5,
+                "lugar": "5 km WNW of Laconia, New Hampshire",
+                "fecha_evento": "2026-11-27 21:54:39",
+                "latitud": 43.5472,
+                "longitud": -71.5339,
+                "profundidad_km": 9.582
+            },
+            {
+                "id": "us6000ue0a",
+                "magnitud": 4.5,
+                "lugar": "Izu Islands, Japan region",
+                "fecha_evento": "2026-11-27 21:47:28",
+                "latitud": 31.1518,
+                "longitud": 140.3307,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xndbvp",
+                "magnitud": 3.3,
+                "lugar": "19 km NNE of Willow, Alaska",
+                "fecha_evento": "2026-11-27 20:55:14",
+                "latitud": 61.918,
+                "longitud": -149.96,
+                "profundidad_km": 5.6
+            },
+            {
+                "id": "pr2026331001",
+                "magnitud": 3.58,
+                "lugar": "24 km SSW of Boca de Yuma, Dominican Republic",
+                "fecha_evento": "2026-11-27 20:08:46",
+                "latitud": 18.1745,
+                "longitud": -68.7018,
+                "profundidad_km": 74
+            },
+            {
+                "id": "aka2026xmyzzg",
+                "magnitud": 2.8,
+                "lugar": "13 km E of Susitna North, Alaska",
+                "fecha_evento": "2026-11-27 18:53:03",
+                "latitud": 62.139,
+                "longitud": -149.591,
+                "profundidad_km": 56.2
+            },
+            {
+                "id": "aka2026xmwxqt",
+                "magnitud": 3,
+                "lugar": "33 km WSW of Nanwalek, Alaska",
+                "fecha_evento": "2026-11-27 17:50:13",
+                "latitud": 59.285,
+                "longitud": -152.491,
+                "profundidad_km": 64.5
+            }
+        ]
     }
 ]
