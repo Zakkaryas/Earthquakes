@@ -68608,5 +68608,661 @@
         "periodo_hasta": "2026-11-28 16:03:46",
         "total_sismos_nuevos": 0,
         "sismos": []
+    },
+    {
+        "fecha_consulta": "2026-11-29 15:59:18",
+        "periodo_desde": "2026-11-28 16:03:46",
+        "periodo_hasta": "2026-11-29 15:59:18",
+        "total_sismos_nuevos": 72,
+        "sismos": [
+            {
+                "id": "aka2026xqkqyr",
+                "magnitud": 2.5,
+                "lugar": "37 km ENE of Port Alsworth, Alaska",
+                "fecha_evento": "2026-11-29 15:41:25",
+                "latitud": 60.324,
+                "longitud": -153.689,
+                "profundidad_km": 201.4
+            },
+            {
+                "id": "us6000uebr",
+                "magnitud": 4.5,
+                "lugar": "70 km WSW of Modisi, Indonesia",
+                "fecha_evento": "2026-11-29 15:19:02",
+                "latitud": 0.1226,
+                "longitud": 123.8897,
+                "profundidad_km": 168.059
+            },
+            {
+                "id": "aka2026xqitxb",
+                "magnitud": 3,
+                "lugar": "34 km E of Denali National Park, Alaska",
+                "fecha_evento": "2026-11-29 14:44:51",
+                "latitud": 63.582,
+                "longitud": -151.04,
+                "profundidad_km": 5
+            },
+            {
+                "id": "pr71540358",
+                "magnitud": 3.05,
+                "lugar": "74 km NNE of Suárez, Puerto Rico",
+                "fecha_evento": "2026-11-29 14:15:01",
+                "latitud": 19.0761666666667,
+                "longitud": -65.6671666666667,
+                "profundidad_km": 26
+            },
+            {
+                "id": "pr71540348",
+                "magnitud": 3.17,
+                "lugar": "76 km NNE of Suárez, Puerto Rico",
+                "fecha_evento": "2026-11-29 12:37:26",
+                "latitud": 19.1056666666667,
+                "longitud": -65.6788333333333,
+                "profundidad_km": 6.73
+            },
+            {
+                "id": "aka2026xqdsfj",
+                "magnitud": 3.1,
+                "lugar": "6 km WNW of Houston, Alaska",
+                "fecha_evento": "2026-11-29 12:12:56",
+                "latitud": 61.647,
+                "longitud": -149.942,
+                "profundidad_km": 14.3
+            },
+            {
+                "id": "us6000ueb2",
+                "magnitud": 4.4,
+                "lugar": "209 km N of Metinaro, Timor Leste",
+                "fecha_evento": "2026-11-29 11:13:56",
+                "latitud": -6.6464,
+                "longitud": 125.5423,
+                "profundidad_km": 534.174
+            },
+            {
+                "id": "ci41582480",
+                "magnitud": 2.45,
+                "lugar": "6 km WSW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-29 09:53:56",
+                "latitud": 33.85367,
+                "longitud": -118.46867,
+                "profundidad_km": 12.39
+            },
+            {
+                "id": "ci41582416",
+                "magnitud": 2.99,
+                "lugar": "5 km SW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-29 08:42:39",
+                "latitud": 33.85833,
+                "longitud": -118.45483,
+                "profundidad_km": 12.49
+            },
+            {
+                "id": "us6000ueaf",
+                "magnitud": 4.6,
+                "lugar": "59 km NE of Lae, Papua New Guinea",
+                "fecha_evento": "2026-11-29 08:38:17",
+                "latitud": -6.3175,
+                "longitud": 147.3531,
+                "profundidad_km": 74.947
+            },
+            {
+                "id": "us6000uea9",
+                "magnitud": 5.3,
+                "lugar": "central Mid-Atlantic Ridge",
+                "fecha_evento": "2026-11-29 07:34:59",
+                "latitud": 8.2395,
+                "longitud": -39.5199,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uea3",
+                "magnitud": 4.2,
+                "lugar": "119 km S of Pýrgos, Greece",
+                "fecha_evento": "2026-11-29 06:49:25",
+                "latitud": 33.9404,
+                "longitud": 25.3032,
+                "profundidad_km": 35.884
+            },
+            {
+                "id": "pr71540328",
+                "magnitud": 2.78,
+                "lugar": "18 km NNW of Camuy, Puerto Rico",
+                "fecha_evento": "2026-11-29 06:47:57",
+                "latitud": 18.6406666666667,
+                "longitud": -66.9018333333333,
+                "profundidad_km": 15.79
+            },
+            {
+                "id": "us6000ue9k",
+                "magnitud": 3.8,
+                "lugar": "5 km SW of Lakeside, Montana",
+                "fecha_evento": "2026-11-29 05:10:10",
+                "latitud": 47.9898,
+                "longitud": -114.2819,
+                "profundidad_km": 22.001
+            },
+            {
+                "id": "ci41582240",
+                "magnitud": 3.33,
+                "lugar": "6 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-29 05:07:20",
+                "latitud": 33.85183,
+                "longitud": -118.45934,
+                "profundidad_km": 12.5
+            },
+            {
+                "id": "us6000ue9g",
+                "magnitud": 4.3,
+                "lugar": "57 km SSW of Wakefield, New Zealand",
+                "fecha_evento": "2026-11-29 04:59:50",
+                "latitud": -41.8352,
+                "longitud": 172.6781,
+                "profundidad_km": 83.63
+            },
+            {
+                "id": "us6000ue9f",
+                "magnitud": 4.9,
+                "lugar": "182 km NW of Tobelo, Indonesia",
+                "fecha_evento": "2026-11-29 04:54:24",
+                "latitud": 2.8131,
+                "longitud": 126.7744,
+                "profundidad_km": 35
+            },
+            {
+                "id": "ci41582184",
+                "magnitud": 2.49,
+                "lugar": "7 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-29 04:22:46",
+                "latitud": 33.846,
+                "longitud": -118.471,
+                "profundidad_km": 13.48
+            },
+            {
+                "id": "us6000ue97",
+                "magnitud": 5,
+                "lugar": "36 km WNW of Naha, Japan",
+                "fecha_evento": "2026-11-29 04:17:11",
+                "latitud": 26.3381,
+                "longitud": 127.3433,
+                "profundidad_km": 38.294
+            },
+            {
+                "id": "aka2026xpnucr",
+                "magnitud": 2.6,
+                "lugar": "80 km S of Kaktovik, Alaska",
+                "fecha_evento": "2026-11-29 04:14:37",
+                "latitud": 69.414,
+                "longitud": -143.501,
+                "profundidad_km": 2.1
+            },
+            {
+                "id": "us6000ue96",
+                "magnitud": 5.1,
+                "lugar": "78 km SSW of Lakatoro, Vanuatu",
+                "fecha_evento": "2026-11-29 04:14:10",
+                "latitud": -16.7684,
+                "longitud": 167.1811,
+                "profundidad_km": 10
+            },
+            {
+                "id": "ci41582168",
+                "magnitud": 3.95,
+                "lugar": "5 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-29 04:08:59",
+                "latitud": 33.85017,
+                "longitud": -118.45517,
+                "profundidad_km": 12.35
+            },
+            {
+                "id": "pr71540293",
+                "magnitud": 3.24,
+                "lugar": "65 km NNE of Punta Cana, Dominican Republic",
+                "fecha_evento": "2026-11-29 03:22:42",
+                "latitud": 19.1046666666667,
+                "longitud": -68.108,
+                "profundidad_km": 47.11
+            },
+            {
+                "id": "hv75077712",
+                "magnitud": 2.99,
+                "lugar": "11 km NE of Pāhala, Hawaii",
+                "fecha_evento": "2026-11-29 02:55:32",
+                "latitud": 19.2756671905518,
+                "longitud": -155.394332885742,
+                "profundidad_km": 29.2399997711182
+            },
+            {
+                "id": "us6000ue8s",
+                "magnitud": 5.1,
+                "lugar": "182 km N of Hicks Bay, New Zealand",
+                "fecha_evento": "2026-11-29 02:27:59",
+                "latitud": -35.9585,
+                "longitud": 178.4101,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xpjtiq",
+                "magnitud": 2.5,
+                "lugar": "45 km S of Port Graham, Alaska",
+                "fecha_evento": "2026-11-29 02:15:07",
+                "latitud": 58.942,
+                "longitud": -151.733,
+                "profundidad_km": 35.8
+            },
+            {
+                "id": "hv75077672",
+                "magnitud": 2.66,
+                "lugar": "12 km SSE of Volcano, Hawaii",
+                "fecha_evento": "2026-11-29 02:01:19",
+                "latitud": 19.344,
+                "longitud": -155.179833333333,
+                "profundidad_km": 6.47
+            },
+            {
+                "id": "aka2026xpirru",
+                "magnitud": 3.6,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-29 01:42:38",
+                "latitud": 51.46,
+                "longitud": 177.782,
+                "profundidad_km": 42.9
+            },
+            {
+                "id": "us6000ue8i",
+                "magnitud": 5.4,
+                "lugar": "170 km NW of Tobelo, Indonesia",
+                "fecha_evento": "2026-11-29 01:30:50",
+                "latitud": 2.734,
+                "longitud": 126.851,
+                "profundidad_km": 35
+            },
+            {
+                "id": "us6000ue8e",
+                "magnitud": 4.5,
+                "lugar": "164 km NW of Tobelo, Indonesia",
+                "fecha_evento": "2026-11-29 01:04:20",
+                "latitud": 2.8097,
+                "longitud": 126.9891,
+                "profundidad_km": 35
+            },
+            {
+                "id": "ci41582024",
+                "magnitud": 2.96,
+                "lugar": "5 km W of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-29 00:31:32",
+                "latitud": 33.85467,
+                "longitud": -118.45067,
+                "profundidad_km": 12.2
+            },
+            {
+                "id": "us6000ue84",
+                "magnitud": 4.4,
+                "lugar": "104 km SSE of San Agustín de Valle Fértil, Argentina",
+                "fecha_evento": "2026-11-29 00:27:25",
+                "latitud": -31.5256,
+                "longitud": -67.1076,
+                "profundidad_km": 118.019
+            },
+            {
+                "id": "us6000ue82",
+                "magnitud": 4.4,
+                "lugar": "73 km SE of Hicks Bay, New Zealand",
+                "fecha_evento": "2026-11-29 00:13:32",
+                "latitud": -38.139,
+                "longitud": 178.792,
+                "profundidad_km": 10
+            },
+            {
+                "id": "ci41581976",
+                "magnitud": 3.5,
+                "lugar": "6 km WSW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 23:42:26",
+                "latitud": 33.86067,
+                "longitud": -118.466,
+                "profundidad_km": 12.1
+            },
+            {
+                "id": "us6000ue7w",
+                "magnitud": 4.8,
+                "lugar": "204 km E of Sola, Vanuatu",
+                "fecha_evento": "2026-11-28 23:31:36",
+                "latitud": -13.8795,
+                "longitud": 169.4471,
+                "profundidad_km": 10
+            },
+            {
+                "id": "ci41581944",
+                "magnitud": 2.51,
+                "lugar": "7 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-28 23:29:42",
+                "latitud": 33.84417,
+                "longitud": -118.47067,
+                "profundidad_km": 11.39
+            },
+            {
+                "id": "ci41581936",
+                "magnitud": 2.6,
+                "lugar": "7 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-28 23:15:58",
+                "latitud": 33.84467,
+                "longitud": -118.4735,
+                "profundidad_km": 13.02
+            },
+            {
+                "id": "us6000ue7s",
+                "magnitud": 4.2,
+                "lugar": "53 km E of Khorugh, Tajikistan",
+                "fecha_evento": "2026-11-28 23:01:40",
+                "latitud": 37.4692,
+                "longitud": 72.1539,
+                "profundidad_km": 199.577
+            },
+            {
+                "id": "aka2026xpdgdc",
+                "magnitud": 2.6,
+                "lugar": "74 km WNW of Petersville, Alaska",
+                "fecha_evento": "2026-11-28 22:59:22",
+                "latitud": 62.678,
+                "longitud": -152.161,
+                "profundidad_km": 0.6
+            },
+            {
+                "id": "us6000ue7n",
+                "magnitud": 4.4,
+                "lugar": "19 km ENE of Kuji, Japan",
+                "fecha_evento": "2026-11-28 22:46:41",
+                "latitud": 40.229,
+                "longitud": 141.9897,
+                "profundidad_km": 55.482
+            },
+            {
+                "id": "ci41581864",
+                "magnitud": 3.93,
+                "lugar": "8 km WSW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 22:27:56",
+                "latitud": 33.865,
+                "longitud": -118.4935,
+                "profundidad_km": 11.39
+            },
+            {
+                "id": "ci41581824",
+                "magnitud": 3.97,
+                "lugar": "7 km WSW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 22:08:11",
+                "latitud": 33.85867,
+                "longitud": -118.47467,
+                "profundidad_km": 12.59
+            },
+            {
+                "id": "ci41581736",
+                "magnitud": 2.78,
+                "lugar": "6 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-28 21:16:29",
+                "latitud": 33.84667,
+                "longitud": -118.45867,
+                "profundidad_km": 11.83
+            },
+            {
+                "id": "aka2026xoztta",
+                "magnitud": 2.6,
+                "lugar": "86 km SSE of Akutan, Alaska",
+                "fecha_evento": "2026-11-28 21:15:53",
+                "latitud": 53.434,
+                "longitud": -165.19,
+                "profundidad_km": 14.5
+            },
+            {
+                "id": "us6000ue77",
+                "magnitud": 5.1,
+                "lugar": "191 km NW of Tobelo, Indonesia",
+                "fecha_evento": "2026-11-28 21:14:25",
+                "latitud": 2.7907,
+                "longitud": 126.6526,
+                "profundidad_km": 31.172
+            },
+            {
+                "id": "us6000ue76",
+                "magnitud": 5,
+                "lugar": "174 km NW of Tobelo, Indonesia",
+                "fecha_evento": "2026-11-28 21:12:46",
+                "latitud": 2.8818,
+                "longitud": 126.934,
+                "profundidad_km": 35.716
+            },
+            {
+                "id": "us6000ue72",
+                "magnitud": 5.2,
+                "lugar": "171 km NW of Tobelo, Indonesia",
+                "fecha_evento": "2026-11-28 21:03:26",
+                "latitud": 2.8645,
+                "longitud": 126.9632,
+                "profundidad_km": 33.526
+            },
+            {
+                "id": "us6000ue6y",
+                "magnitud": 2.7,
+                "lugar": "176 km NNE of Yakutat, Alaska",
+                "fecha_evento": "2026-11-28 20:40:26",
+                "latitud": 61.0076,
+                "longitud": -138.4946,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us6000ue6v",
+                "magnitud": 4.5,
+                "lugar": "10 km ENE of Ambon, Indonesia",
+                "fecha_evento": "2026-11-28 20:20:34",
+                "latitud": -3.6774,
+                "longitud": 128.2728,
+                "profundidad_km": 90.597
+            },
+            {
+                "id": "us6000ue6n",
+                "magnitud": 5.1,
+                "lugar": "53 km SSW of Watson Lake, Canada",
+                "fecha_evento": "2026-11-28 20:13:33",
+                "latitud": 59.632,
+                "longitud": -129.1415,
+                "profundidad_km": 10
+            },
+            {
+                "id": "ci41581616",
+                "magnitud": 2.53,
+                "lugar": "8 km WSW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 20:06:41",
+                "latitud": 33.84967,
+                "longitud": -118.4825,
+                "profundidad_km": 11.34
+            },
+            {
+                "id": "ci41581520",
+                "magnitud": 3.42,
+                "lugar": "8 km WSW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 19:43:04",
+                "latitud": 33.84683,
+                "longitud": -118.4895,
+                "profundidad_km": 11.68
+            },
+            {
+                "id": "nc75470976",
+                "magnitud": 2.83,
+                "lugar": "26 km W of Petrolia, CA",
+                "fecha_evento": "2026-11-28 19:41:40",
+                "latitud": 40.2958335876465,
+                "longitud": -124.587669372559,
+                "profundidad_km": 21.0599994659424
+            },
+            {
+                "id": "ci41581512",
+                "magnitud": 4.5,
+                "lugar": "7 km WSW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 19:41:21",
+                "latitud": 33.852,
+                "longitud": -118.47033,
+                "profundidad_km": 12.75
+            },
+            {
+                "id": "hv75077542",
+                "magnitud": 2.49,
+                "lugar": "13 km SE of Pāhala, Hawaii",
+                "fecha_evento": "2026-11-28 19:32:40",
+                "latitud": 19.1113338470459,
+                "longitud": -155.390838623047,
+                "profundidad_km": 30.2700004577637
+            },
+            {
+                "id": "ci41581488",
+                "magnitud": 2.54,
+                "lugar": "7 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-28 19:27:26",
+                "latitud": 33.847,
+                "longitud": -118.478,
+                "profundidad_km": 12.42
+            },
+            {
+                "id": "us6000ue69",
+                "magnitud": 4.5,
+                "lugar": "Bonin Islands, Japan region",
+                "fecha_evento": "2026-11-28 19:25:35",
+                "latitud": 26.2373,
+                "longitud": 143.6868,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ue6i",
+                "magnitud": 4.1,
+                "lugar": "128 km S of Unalaska, Alaska",
+                "fecha_evento": "2026-11-28 19:04:41",
+                "latitud": 52.7192,
+                "longitud": -166.6393,
+                "profundidad_km": 10
+            },
+            {
+                "id": "ci41581448",
+                "magnitud": 3.77,
+                "lugar": "6 km SW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 19:03:29",
+                "latitud": 33.85367,
+                "longitud": -118.4655,
+                "profundidad_km": 13.74
+            },
+            {
+                "id": "aka2026xoukre",
+                "magnitud": 2.5,
+                "lugar": "31 km SSE of Nelchina, Alaska",
+                "fecha_evento": "2026-11-28 18:34:44",
+                "latitud": 61.714,
+                "longitud": -146.621,
+                "profundidad_km": 14.4
+            },
+            {
+                "id": "ci41581392",
+                "magnitud": 2.97,
+                "lugar": "8 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-28 18:32:29",
+                "latitud": 33.84617,
+                "longitud": -118.48116,
+                "profundidad_km": 12.96
+            },
+            {
+                "id": "ci41581384",
+                "magnitud": 2.69,
+                "lugar": "8 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-28 18:31:33",
+                "latitud": 33.83667,
+                "longitud": -118.486,
+                "profundidad_km": 15.96
+            },
+            {
+                "id": "ci41581376",
+                "magnitud": 3.7,
+                "lugar": "6 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-28 18:30:45",
+                "latitud": 33.84867,
+                "longitud": -118.46117,
+                "profundidad_km": 13.26
+            },
+            {
+                "id": "ci41581368",
+                "magnitud": 2.72,
+                "lugar": "8 km WSW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 18:29:30",
+                "latitud": 33.85767,
+                "longitud": -118.4905,
+                "profundidad_km": 10.56
+            },
+            {
+                "id": "us6000ue5j",
+                "magnitud": 4.2,
+                "lugar": "13 km E of Zangguy, China",
+                "fecha_evento": "2026-11-28 18:19:07",
+                "latitud": 37.2798,
+                "longitud": 78.9142,
+                "profundidad_km": 10
+            },
+            {
+                "id": "nc75470926",
+                "magnitud": 2.54,
+                "lugar": "22 km SSE of Somes Bar, CA",
+                "fecha_evento": "2026-11-28 18:07:45",
+                "latitud": 41.1961669921875,
+                "longitud": -123.376335144043,
+                "profundidad_km": 35.3300018310547
+            },
+            {
+                "id": "ci41581272",
+                "magnitud": 3.68,
+                "lugar": "5 km SW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 18:01:36",
+                "latitud": 33.85683,
+                "longitud": -118.4595,
+                "profundidad_km": 10.1
+            },
+            {
+                "id": "us6000ue5a",
+                "magnitud": 4.3,
+                "lugar": "5 km NE of Imabetsu, Japan",
+                "fecha_evento": "2026-11-28 17:51:26",
+                "latitud": 41.206,
+                "longitud": 140.5379,
+                "profundidad_km": 166.345
+            },
+            {
+                "id": "us6000ue52",
+                "magnitud": 5.2,
+                "lugar": "169 km N of Hicks Bay, New Zealand",
+                "fecha_evento": "2026-11-28 17:38:14",
+                "latitud": -36.0716,
+                "longitud": 178.3801,
+                "profundidad_km": 10
+            },
+            {
+                "id": "ci41581144",
+                "magnitud": 2.63,
+                "lugar": "7 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-28 17:33:20",
+                "latitud": 33.83983,
+                "longitud": -118.47583,
+                "profundidad_km": 14.4
+            },
+            {
+                "id": "ci41581136",
+                "magnitud": 5.01,
+                "lugar": "5 km SW of Manhattan Beach, CA",
+                "fecha_evento": "2026-11-28 17:30:29",
+                "latitud": 33.85717,
+                "longitud": -118.45983,
+                "profundidad_km": 12.82
+            },
+            {
+                "id": "us6000ue4w",
+                "magnitud": 5.5,
+                "lugar": "189 km N of Hicks Bay, New Zealand",
+                "fecha_evento": "2026-11-28 17:10:04",
+                "latitud": -35.8894,
+                "longitud": 178.3801,
+                "profundidad_km": 10
+            }
+        ]
     }
 ]
