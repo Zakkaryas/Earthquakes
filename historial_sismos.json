@@ -69271,5 +69271,895 @@
         "periodo_hasta": "2026-11-29 16:07:15",
         "total_sismos_nuevos": 0,
         "sismos": []
+    },
+    {
+        "fecha_consulta": "2026-11-30 19:55:03",
+        "periodo_desde": "2026-11-29 16:07:15",
+        "periodo_hasta": "2026-11-30 19:55:03",
+        "total_sismos_nuevos": 98,
+        "sismos": [
+            {
+                "id": "hv75078357",
+                "magnitud": 2.99,
+                "lugar": "42 km S of Mākena, Hawaii",
+                "fecha_evento": "2026-11-30 19:21:47",
+                "latitud": 20.2716666666667,
+                "longitud": -156.387833333333,
+                "profundidad_km": 46.79
+            },
+            {
+                "id": "us6000ueky",
+                "magnitud": 4.7,
+                "lugar": "273 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 19:17:38",
+                "latitud": 51.6823,
+                "longitud": 176.7162,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xsmlap",
+                "magnitud": 4.2,
+                "lugar": "274 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 18:33:50",
+                "latitud": 51.859,
+                "longitud": 176.881,
+                "profundidad_km": 0.6
+            },
+            {
+                "id": "us6000uekg",
+                "magnitud": 4.4,
+                "lugar": "51 km SSE of Jurm, Afghanistan",
+                "fecha_evento": "2026-11-30 18:16:07",
+                "latitud": 36.4207,
+                "longitud": 71.002,
+                "profundidad_km": 138.65
+            },
+            {
+                "id": "nn00927657",
+                "magnitud": 4.44,
+                "lugar": "18 km SE of Silver Springs, Nevada",
+                "fecha_evento": "2026-11-30 18:01:30",
+                "latitud": 39.2964,
+                "longitud": -119.07,
+                "profundidad_km": 6
+            },
+            {
+                "id": "aka2026xsldgx",
+                "magnitud": 2.9,
+                "lugar": "74 km WNW of Petersville, Alaska",
+                "fecha_evento": "2026-11-30 17:54:55",
+                "latitud": 62.67,
+                "longitud": -152.17,
+                "profundidad_km": 5
+            },
+            {
+                "id": "aka2026xskmsd",
+                "magnitud": 2.9,
+                "lugar": "98 km SE of Perryville, Alaska",
+                "fecha_evento": "2026-11-30 17:35:52",
+                "latitud": 55.297,
+                "longitud": -158.017,
+                "profundidad_km": 5
+            },
+            {
+                "id": "aka2026xsjary",
+                "magnitud": 3.8,
+                "lugar": "271 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 16:51:49",
+                "latitud": 51.754,
+                "longitud": 176.739,
+                "profundidad_km": 4.9
+            },
+            {
+                "id": "aka2026xsifvw",
+                "magnitud": 3.7,
+                "lugar": "269 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 16:27:52",
+                "latitud": 51.954,
+                "longitud": 176.869,
+                "profundidad_km": 3.9
+            },
+            {
+                "id": "aka2026xshfgw",
+                "magnitud": 4.4,
+                "lugar": "288 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 15:57:17",
+                "latitud": 51.788,
+                "longitud": 177.042,
+                "profundidad_km": 6.1
+            },
+            {
+                "id": "us6000uej0",
+                "magnitud": 4.7,
+                "lugar": "26 km WSW of Tiquisate, Guatemala",
+                "fecha_evento": "2026-11-30 15:50:25",
+                "latitud": 14.1818,
+                "longitud": -91.5825,
+                "profundidad_km": 83.91
+            },
+            {
+                "id": "aka2026xsgvod",
+                "magnitud": 3.7,
+                "lugar": "298 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 15:46:04",
+                "latitud": 51.804,
+                "longitud": 177.226,
+                "profundidad_km": 9.5
+            },
+            {
+                "id": "aka2026xsgvfa",
+                "magnitud": 3.9,
+                "lugar": "289 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 15:45:04",
+                "latitud": 51.694,
+                "longitud": 176.984,
+                "profundidad_km": 13.2
+            },
+            {
+                "id": "aka2026xsglmq",
+                "magnitud": 3.8,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 15:34:31",
+                "latitud": 51.858,
+                "longitud": 177.376,
+                "profundidad_km": 1.8
+            },
+            {
+                "id": "us6000ueix",
+                "magnitud": 4.5,
+                "lugar": "287 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 15:30:43",
+                "latitud": 51.5997,
+                "longitud": 176.8794,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xsgevk",
+                "magnitud": 4.3,
+                "lugar": "283 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 15:26:47",
+                "latitud": 51.77,
+                "longitud": 176.962,
+                "profundidad_km": 10.2
+            },
+            {
+                "id": "aka2026xsgbcx",
+                "magnitud": 4.1,
+                "lugar": "284 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 15:22:30",
+                "latitud": 51.876,
+                "longitud": 177.051,
+                "profundidad_km": 5.9
+            },
+            {
+                "id": "us6000ueit",
+                "magnitud": 4.7,
+                "lugar": "22 km NE of El Bolsón, Argentina",
+                "fecha_evento": "2026-11-30 15:16:41",
+                "latitud": -41.7984,
+                "longitud": -71.3646,
+                "profundidad_km": 211.722
+            },
+            {
+                "id": "pr71540498",
+                "magnitud": 2.99,
+                "lugar": "58 km N of Cruz Bay, U.S. Virgin Islands",
+                "fecha_evento": "2026-11-30 14:23:21",
+                "latitud": 18.8523333333333,
+                "longitud": -64.69,
+                "profundidad_km": 11.31
+            },
+            {
+                "id": "aka2026xsdwhy",
+                "magnitud": 3.6,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 14:17:05",
+                "latitud": 51.842,
+                "longitud": 177.409,
+                "profundidad_km": 7.4
+            },
+            {
+                "id": "aka2026xsdlix",
+                "magnitud": 4.1,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 14:04:20",
+                "latitud": 51.772,
+                "longitud": 177.252,
+                "profundidad_km": 10.5
+            },
+            {
+                "id": "aka2026xsdkqg",
+                "magnitud": 3.7,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 14:03:30",
+                "latitud": 51.828,
+                "longitud": 177.3,
+                "profundidad_km": 6.1
+            },
+            {
+                "id": "us6000uej7",
+                "magnitud": 2.5,
+                "lugar": "19 km NNW of Goldsmith, Texas",
+                "fecha_evento": "2026-11-30 13:52:32",
+                "latitud": 32.1405,
+                "longitud": -102.6887,
+                "profundidad_km": 5.861
+            },
+            {
+                "id": "aka2026xsczwr",
+                "magnitud": 2.6,
+                "lugar": "42 km NE of Chase, Alaska",
+                "fecha_evento": "2026-11-30 13:51:06",
+                "latitud": 62.684,
+                "longitud": -149.444,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us6000uei4",
+                "magnitud": 6.8,
+                "lugar": "4 km ESE of Nueva Palestina, Mexico",
+                "fecha_evento": "2026-11-30 13:36:01",
+                "latitud": 16.475,
+                "longitud": -93.598,
+                "profundidad_km": 138.61
+            },
+            {
+                "id": "us6000uei5",
+                "magnitud": 4.5,
+                "lugar": "273 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 13:11:52",
+                "latitud": 51.7199,
+                "longitud": 176.7548,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uei0",
+                "magnitud": 5,
+                "lugar": "275 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 13:00:00",
+                "latitud": 52.1757,
+                "longitud": 177.0991,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uehy",
+                "magnitud": 5.2,
+                "lugar": "261 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 12:53:16",
+                "latitud": 51.7523,
+                "longitud": 176.5827,
+                "profundidad_km": 10
+            },
+            {
+                "id": "ci41583368",
+                "magnitud": 2.46,
+                "lugar": "1 km WNW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-30 12:37:33",
+                "latitud": 33.8685,
+                "longitud": -118.41233,
+                "profundidad_km": 11.03
+            },
+            {
+                "id": "pr71540458",
+                "magnitud": 2.96,
+                "lugar": "57 km N of Isabela, Puerto Rico",
+                "fecha_evento": "2026-11-30 11:01:37",
+                "latitud": 19.016,
+                "longitud": -67.0578333333333,
+                "profundidad_km": 10.38
+            },
+            {
+                "id": "aka2026xrxaje",
+                "magnitud": 4.4,
+                "lugar": "276 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 10:51:43",
+                "latitud": 51.855,
+                "longitud": 176.908,
+                "profundidad_km": 16
+            },
+            {
+                "id": "aka2026xrwxfr",
+                "magnitud": 4.4,
+                "lugar": "239 km SE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 10:47:53",
+                "latitud": 51.669,
+                "longitud": 176.12,
+                "profundidad_km": 3.2
+            },
+            {
+                "id": "aka2026xrwlld",
+                "magnitud": 4.6,
+                "lugar": "289 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 10:34:31",
+                "latitud": 51.727,
+                "longitud": 177.013,
+                "profundidad_km": 9.3
+            },
+            {
+                "id": "us6000uehk",
+                "magnitud": 5.3,
+                "lugar": "northern Mid-Atlantic Ridge",
+                "fecha_evento": "2026-11-30 10:33:59",
+                "latitud": 23.8036,
+                "longitud": -46.3452,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uehf",
+                "magnitud": 5,
+                "lugar": "63 km NNE of Isangel, Vanuatu",
+                "fecha_evento": "2026-11-30 10:32:20",
+                "latitud": -19.0523,
+                "longitud": 169.5922,
+                "profundidad_km": 294.788
+            },
+            {
+                "id": "aka2026xrvzuq",
+                "magnitud": 3.9,
+                "lugar": "291 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 10:21:08",
+                "latitud": 51.89,
+                "longitud": 177.175,
+                "profundidad_km": 8.3
+            },
+            {
+                "id": "aka2026xrtwbj",
+                "magnitud": 3.2,
+                "lugar": "113 km SE of Akhiok, Alaska",
+                "fecha_evento": "2026-11-30 09:16:52",
+                "latitud": 56.121,
+                "longitud": -153.079,
+                "profundidad_km": 35.4
+            },
+            {
+                "id": "pr71540443",
+                "magnitud": 3.06,
+                "lugar": "18 km NNW of Charlotte Amalie, U.S. Virgin Islands",
+                "fecha_evento": "2026-11-30 08:54:25",
+                "latitud": 18.4958333333333,
+                "longitud": -64.9973333333333,
+                "profundidad_km": 29.42
+            },
+            {
+                "id": "pr71540438",
+                "magnitud": 2.82,
+                "lugar": "41 km N of Suárez, Puerto Rico",
+                "fecha_evento": "2026-11-30 08:25:07",
+                "latitud": 18.8053333333333,
+                "longitud": -65.8336666666667,
+                "profundidad_km": 24.93
+            },
+            {
+                "id": "aka2026xrsbpi",
+                "magnitud": 4,
+                "lugar": "299 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 08:23:14",
+                "latitud": 51.865,
+                "longitud": 177.279,
+                "profundidad_km": 10.6
+            },
+            {
+                "id": "us6000uegm",
+                "magnitud": 4.6,
+                "lugar": "64 km NNW of Arthurs Point, New Zealand",
+                "fecha_evento": "2026-11-30 07:49:00",
+                "latitud": -44.4711,
+                "longitud": 168.2714,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uegn",
+                "magnitud": 4.6,
+                "lugar": "274 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 07:45:42",
+                "latitud": 51.9558,
+                "longitud": 176.9512,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xrqqno",
+                "magnitud": 4.2,
+                "lugar": "275 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 07:40:24",
+                "latitud": 51.879,
+                "longitud": 176.912,
+                "profundidad_km": 3.6
+            },
+            {
+                "id": "aka2026xrqana",
+                "magnitud": 3.3,
+                "lugar": "16 km SE of Akhiok, Alaska",
+                "fecha_evento": "2026-11-30 07:22:01",
+                "latitud": 56.843,
+                "longitud": -153.966,
+                "profundidad_km": 32.1
+            },
+            {
+                "id": "aka2026xrpwdq",
+                "magnitud": 3.6,
+                "lugar": "112 km SE of Akhiok, Alaska",
+                "fecha_evento": "2026-11-30 07:19:20",
+                "latitud": 56.132,
+                "longitud": -153.08,
+                "profundidad_km": 29.1
+            },
+            {
+                "id": "aka2026xrpxui",
+                "magnitud": 3.1,
+                "lugar": "103 km SE of Akhiok, Alaska",
+                "fecha_evento": "2026-11-30 07:18:43",
+                "latitud": 56.227,
+                "longitud": -153.102,
+                "profundidad_km": 32.5
+            },
+            {
+                "id": "aka2026xrpueh",
+                "magnitud": 4.2,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 07:14:43",
+                "latitud": 51.811,
+                "longitud": 177.274,
+                "profundidad_km": 7
+            },
+            {
+                "id": "us6000uegc",
+                "magnitud": 5.2,
+                "lugar": "Kermadec Islands region",
+                "fecha_evento": "2026-11-30 07:12:25",
+                "latitud": -28.1181,
+                "longitud": -178.1296,
+                "profundidad_km": 93.38
+            },
+            {
+                "id": "us6000uegb",
+                "magnitud": 4.5,
+                "lugar": "276 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 07:07:25",
+                "latitud": 51.932,
+                "longitud": 176.9697,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ueg9",
+                "magnitud": 4.9,
+                "lugar": "296 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 07:04:42",
+                "latitud": 51.6758,
+                "longitud": 177.0918,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xrpdmn",
+                "magnitud": 4.4,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 06:55:31",
+                "latitud": 51.863,
+                "longitud": 177.453,
+                "profundidad_km": 8.8
+            },
+            {
+                "id": "us6000ueg6",
+                "magnitud": 5.4,
+                "lugar": "287 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 06:52:54",
+                "latitud": 52.178,
+                "longitud": 177.278,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xrorqy",
+                "magnitud": 3.7,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 06:41:42",
+                "latitud": 51.87,
+                "longitud": 177.338,
+                "profundidad_km": 7.4
+            },
+            {
+                "id": "us6000uefv",
+                "magnitud": 4.9,
+                "lugar": "283 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 06:25:01",
+                "latitud": 52.202,
+                "longitud": 177.2298,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uefx",
+                "magnitud": 4.3,
+                "lugar": "283 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 06:21:43",
+                "latitud": 51.793,
+                "longitud": 176.98,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xrnqcw",
+                "magnitud": 3.9,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 06:10:04",
+                "latitud": 51.837,
+                "longitud": 177.339,
+                "profundidad_km": 8
+            },
+            {
+                "id": "aka2026xrnlup",
+                "magnitud": 4.3,
+                "lugar": "286 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 06:04:56",
+                "latitud": 51.768,
+                "longitud": 177.005,
+                "profundidad_km": 6.4
+            },
+            {
+                "id": "aka2026xrndth",
+                "magnitud": 3.9,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 05:55:50",
+                "latitud": 51.834,
+                "longitud": 177.321,
+                "profundidad_km": 16.6
+            },
+            {
+                "id": "aka2026xrnbcn",
+                "magnitud": 4.1,
+                "lugar": "286 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 05:52:35",
+                "latitud": 51.984,
+                "longitud": 177.155,
+                "profundidad_km": 3.9
+            },
+            {
+                "id": "aka2026xrmwhp",
+                "magnitud": 4.4,
+                "lugar": "291 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 05:47:07",
+                "latitud": 51.865,
+                "longitud": 177.146,
+                "profundidad_km": 7.6
+            },
+            {
+                "id": "aka2026xrmvli",
+                "magnitud": 2.9,
+                "lugar": "111 km SE of Akhiok, Alaska",
+                "fecha_evento": "2026-11-30 05:45:46",
+                "latitud": 56.141,
+                "longitud": -153.082,
+                "profundidad_km": 28.4
+            },
+            {
+                "id": "us6000uefc",
+                "magnitud": 5.3,
+                "lugar": "281 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 05:21:59",
+                "latitud": 51.6339,
+                "longitud": 176.7996,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uef8",
+                "magnitud": 5,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 05:18:25",
+                "latitud": 51.7009,
+                "longitud": 177.2714,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xrlrzq",
+                "magnitud": 4.2,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 05:12:54",
+                "latitud": 51.483,
+                "longitud": 177.008,
+                "profundidad_km": 2.3
+            },
+            {
+                "id": "us6000uef9",
+                "magnitud": 4.2,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 05:04:36",
+                "latitud": 51.5867,
+                "longitud": 177.2345,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uef2",
+                "magnitud": 4.8,
+                "lugar": "272 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 04:55:15",
+                "latitud": 51.5943,
+                "longitud": 176.6219,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026xrlces",
+                "magnitud": 4.1,
+                "lugar": "287 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 04:53:58",
+                "latitud": 51.711,
+                "longitud": 176.97,
+                "profundidad_km": 9.1
+            },
+            {
+                "id": "aka2026xrkpep",
+                "magnitud": 4.4,
+                "lugar": "279 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 04:38:53",
+                "latitud": 51.773,
+                "longitud": 176.885,
+                "profundidad_km": 8.4
+            },
+            {
+                "id": "us6000ueey",
+                "magnitud": 4.7,
+                "lugar": "292 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 04:36:02",
+                "latitud": 51.9398,
+                "longitud": 177.2183,
+                "profundidad_km": 15.145
+            },
+            {
+                "id": "us6000uef5",
+                "magnitud": 4.2,
+                "lugar": "284 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 04:32:33",
+                "latitud": 51.9744,
+                "longitud": 177.1106,
+                "profundidad_km": 5.698
+            },
+            {
+                "id": "us6000uefq",
+                "magnitud": 4.3,
+                "lugar": "274 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 04:29:20",
+                "latitud": 51.5253,
+                "longitud": 176.5733,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uef4",
+                "magnitud": 4.2,
+                "lugar": "284 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 04:28:24",
+                "latitud": 51.5989,
+                "longitud": 176.819,
+                "profundidad_km": 16.064
+            },
+            {
+                "id": "us6000uef0",
+                "magnitud": 3.8,
+                "lugar": "285 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 04:25:20",
+                "latitud": 51.7962,
+                "longitud": 177.0005,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uefi",
+                "magnitud": 4.4,
+                "lugar": "293 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:54:52",
+                "latitud": 51.7293,
+                "longitud": 177.0887,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ueew",
+                "magnitud": 4.1,
+                "lugar": "294 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:54:31",
+                "latitud": 51.6564,
+                "longitud": 177.0385,
+                "profundidad_km": 24.449
+            },
+            {
+                "id": "aka2026xrjakc",
+                "magnitud": 4.6,
+                "lugar": "15 km S of Karluk, Alaska",
+                "fecha_evento": "2026-11-30 03:51:59",
+                "latitud": 57.427,
+                "longitud": -154.488,
+                "profundidad_km": 28.4
+            },
+            {
+                "id": "us6000uees",
+                "magnitud": 4.1,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-11-30 03:51:22",
+                "latitud": 51.6673,
+                "longitud": 177.1727,
+                "profundidad_km": 8.629
+            },
+            {
+                "id": "us6000ueem",
+                "magnitud": 4.8,
+                "lugar": "293 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:47:17",
+                "latitud": 52.1443,
+                "longitud": 177.3519,
+                "profundidad_km": 10.818
+            },
+            {
+                "id": "aka2026xritou",
+                "magnitud": 3.5,
+                "lugar": "4 km WNW of Willow, Alaska",
+                "fecha_evento": "2026-11-30 03:44:06",
+                "latitud": 61.757,
+                "longitud": -150.12,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us6000ueee",
+                "magnitud": 5.6,
+                "lugar": "287 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:35:07",
+                "latitud": 51.7667,
+                "longitud": 177.0082,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ueek",
+                "magnitud": 4,
+                "lugar": "288 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:28:27",
+                "latitud": 51.6562,
+                "longitud": 176.9375,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000ueej",
+                "magnitud": 4.6,
+                "lugar": "280 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:24:42",
+                "latitud": 51.7895,
+                "longitud": 176.9232,
+                "profundidad_km": 10
+            },
+            {
+                "id": "pr71540418",
+                "magnitud": 2.8,
+                "lugar": "40 km WNW of Saint Croix, U.S. Virgin Islands",
+                "fecha_evento": "2026-11-30 03:19:32",
+                "latitud": 17.8383333333333,
+                "longitud": -65.1118333333333,
+                "profundidad_km": 13.21
+            },
+            {
+                "id": "us6000ueea",
+                "magnitud": 5.4,
+                "lugar": "284 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:18:11",
+                "latitud": 51.5397,
+                "longitud": 176.7658,
+                "profundidad_km": 19.348
+            },
+            {
+                "id": "us6000uee7",
+                "magnitud": 6,
+                "lugar": "287 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:12:50",
+                "latitud": 51.9239,
+                "longitud": 177.1265,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uee5",
+                "magnitud": 7.4,
+                "lugar": "295 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-11-30 03:07:41",
+                "latitud": 51.7693,
+                "longitud": 177.1494,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us6000uee1",
+                "magnitud": 5.1,
+                "lugar": "78 km NNW of Thang, India",
+                "fecha_evento": "2026-11-30 02:48:30",
+                "latitud": 35.598,
+                "longitud": 76.535,
+                "profundidad_km": 37.861
+            },
+            {
+                "id": "us6000uedw",
+                "magnitud": 4.4,
+                "lugar": "197 km S of Burica, Panama",
+                "fecha_evento": "2026-11-30 01:49:09",
+                "latitud": 6.2609,
+                "longitud": -82.6469,
+                "profundidad_km": 10
+            },
+            {
+                "id": "ci41583048",
+                "magnitud": 3.55,
+                "lugar": "8 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2026-11-30 00:47:32",
+                "latitud": 33.84517,
+                "longitud": -118.48067,
+                "profundidad_km": 10.42
+            },
+            {
+                "id": "aka2026xrcsge",
+                "magnitud": 3.5,
+                "lugar": "272 km SSE of False Pass, Alaska",
+                "fecha_evento": "2026-11-30 00:44:12",
+                "latitud": 52.588,
+                "longitud": -161.866,
+                "profundidad_km": 18.3
+            },
+            {
+                "id": "aka2026xrbxur",
+                "magnitud": 2.6,
+                "lugar": "27 km SSW of Trapper Creek, Alaska",
+                "fecha_evento": "2026-11-30 00:19:06",
+                "latitud": 62.079,
+                "longitud": -150.385,
+                "profundidad_km": 55.6
+            },
+            {
+                "id": "nc75471581",
+                "magnitud": 3.25,
+                "lugar": "81 km W of Petrolia, CA",
+                "fecha_evento": "2026-11-29 23:37:46",
+                "latitud": 40.3639984130859,
+                "longitud": -125.240501403809,
+                "profundidad_km": 23.0799999237061
+            },
+            {
+                "id": "pr2026333000",
+                "magnitud": 3.52,
+                "lugar": "35 km NE of Miches, Dominican Republic",
+                "fecha_evento": "2026-11-29 22:36:13",
+                "latitud": 19.1795,
+                "longitud": -68.7806,
+                "profundidad_km": 21
+            },
+            {
+                "id": "us6000ued6",
+                "magnitud": 2.5,
+                "lugar": "31 km NW of Toyah, Texas",
+                "fecha_evento": "2026-11-29 21:54:22",
+                "latitud": 31.4933,
+                "longitud": -104.0472,
+                "profundidad_km": 9.141
+            },
+            {
+                "id": "us6000ued7",
+                "magnitud": 5,
+                "lugar": "104 km ENE of Georgetown, Saint Helena",
+                "fecha_evento": "2026-11-29 21:48:19",
+                "latitud": -7.6218,
+                "longitud": -13.5129,
+                "profundidad_km": 10
+            },
+            {
+                "id": "tx2026xnbtiv",
+                "magnitud": 3.1,
+                "lugar": "36 km NW of Toyah, Texas",
+                "fecha_evento": "2026-11-29 21:27:24",
+                "latitud": 31.544,
+                "longitud": -104.062,
+                "profundidad_km": 7.2406
+            },
+            {
+                "id": "us6000uecw",
+                "magnitud": 5.2,
+                "lugar": "173 km NW of Sola, Vanuatu",
+                "fecha_evento": "2026-11-29 20:29:07",
+                "latitud": -12.8423,
+                "longitud": 166.345,
+                "profundidad_km": 10
+            },
+            {
+                "id": "uu80166726",
+                "magnitud": 3.21,
+                "lugar": "15 km NNE of Milford, Utah",
+                "fecha_evento": "2026-11-29 20:12:52",
+                "latitud": 38.5161666666667,
+                "longitud": -112.923333333333,
+                "profundidad_km": 3.94
+            }
+        ]
     }
 ]
