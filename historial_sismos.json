@@ -70635,5 +70635,12 @@
                 "profundidad_km": 24.81
             }
         ]
+    },
+    {
+        "fecha_consulta": "2026-12-02 04:12:15",
+        "periodo_desde": "2026-12-02 03:55:12",
+        "periodo_hasta": "2026-12-02 04:12:15",
+        "total_sismos_nuevos": 0,
+        "sismos": []
     }
 ]
