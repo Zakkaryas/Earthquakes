@@ -75934,5 +75934,373 @@
         "periodo_hasta": "2026-12-15 03:23:22",
         "total_sismos_nuevos": 0,
         "sismos": []
+    },
+    {
+        "fecha_consulta": "2026-12-16 02:46:27",
+        "periodo_desde": "2026-12-15 03:23:22",
+        "periodo_hasta": "2026-12-16 02:46:27",
+        "total_sismos_nuevos": 40,
+        "sismos": [
+            {
+                "id": "aka2026yuulpz",
+                "magnitud": 2.9,
+                "lugar": "119 km SE of Chignik, Alaska",
+                "fecha_evento": "2026-12-16 02:24:30",
+                "latitud": 55.568,
+                "longitud": -156.991,
+                "profundidad_km": 8.9
+            },
+            {
+                "id": "us7000u6gh",
+                "magnitud": 4.5,
+                "lugar": "south of the Fiji Islands",
+                "fecha_evento": "2026-12-16 02:03:39",
+                "latitud": -24.3212,
+                "longitud": 179.7991,
+                "profundidad_km": 532.149
+            },
+            {
+                "id": "us7000u6fx",
+                "magnitud": 5.7,
+                "lugar": "Bonin Islands, Japan region",
+                "fecha_evento": "2026-12-16 01:00:48",
+                "latitud": 27.4159,
+                "longitud": 138.92,
+                "profundidad_km": 567.115
+            },
+            {
+                "id": "aka2026yuqqwf",
+                "magnitud": 3.5,
+                "lugar": "211 km SE of Chiniak, Alaska",
+                "fecha_evento": "2026-12-16 00:30:26",
+                "latitud": 56.408,
+                "longitud": -149.59,
+                "profundidad_km": 5
+            },
+            {
+                "id": "aka2026yuowjv",
+                "magnitud": 2.5,
+                "lugar": "10 km ESE of Willow, Alaska",
+                "fecha_evento": "2026-12-15 23:37:15",
+                "latitud": 61.723,
+                "longitud": -149.853,
+                "profundidad_km": 9.9
+            },
+            {
+                "id": "aka2026yunyit",
+                "magnitud": 2.7,
+                "lugar": "100 km SE of Ugashik, Alaska",
+                "fecha_evento": "2026-12-15 23:09:13",
+                "latitud": 56.989,
+                "longitud": -156.044,
+                "profundidad_km": 5
+            },
+            {
+                "id": "aka2026yumszw",
+                "magnitud": 2.5,
+                "lugar": "79 km WSW of Karluk, Alaska",
+                "fecha_evento": "2026-12-15 22:33:07",
+                "latitud": 57.394,
+                "longitud": -155.732,
+                "profundidad_km": 62.2
+            },
+            {
+                "id": "aka2026yumnvj",
+                "magnitud": 3.3,
+                "lugar": "224 km SE of Chiniak, Alaska",
+                "fecha_evento": "2026-12-15 22:27:18",
+                "latitud": 56.447,
+                "longitud": -149.262,
+                "profundidad_km": 9.6
+            },
+            {
+                "id": "hv75085267",
+                "magnitud": 3.91,
+                "lugar": "6 km WSW of Kahaluu-Keauhou, Hawaii",
+                "fecha_evento": "2026-12-15 22:24:53",
+                "latitud": 19.551,
+                "longitud": -156.016,
+                "profundidad_km": 22.01
+            },
+            {
+                "id": "aka2026yultcr",
+                "magnitud": 2.9,
+                "lugar": "116 km SE of Chignik, Alaska",
+                "fecha_evento": "2026-12-15 22:03:17",
+                "latitud": 55.607,
+                "longitud": -157.007,
+                "profundidad_km": 6.2
+            },
+            {
+                "id": "aka2026yulqux",
+                "magnitud": 3.9,
+                "lugar": "131 km SE of Chignik, Alaska",
+                "fecha_evento": "2026-12-15 22:00:35",
+                "latitud": 55.46,
+                "longitud": -156.922,
+                "profundidad_km": 15.1
+            },
+            {
+                "id": "us7000u6eh",
+                "magnitud": 4.6,
+                "lugar": "181 km SW of Nikolski, Alaska",
+                "fecha_evento": "2026-12-15 20:50:55",
+                "latitud": 51.8352,
+                "longitud": -170.8146,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026yuhove",
+                "magnitud": 3.5,
+                "lugar": "17 km E of Funny River, Alaska",
+                "fecha_evento": "2026-12-15 19:58:22",
+                "latitud": 60.516,
+                "longitud": -150.445,
+                "profundidad_km": 40.9
+            },
+            {
+                "id": "us7000u6e5",
+                "magnitud": 4.6,
+                "lugar": "140 km NW of Tobelo, Indonesia",
+                "fecha_evento": "2026-12-15 19:23:08",
+                "latitud": 2.6408,
+                "longitud": 127.1355,
+                "profundidad_km": 78.919
+            },
+            {
+                "id": "us7000u6e1",
+                "magnitud": 5.3,
+                "lugar": "24 km NW of Norsup, Vanuatu",
+                "fecha_evento": "2026-12-15 19:12:27",
+                "latitud": -15.9244,
+                "longitud": 167.218,
+                "profundidad_km": 34.061
+            },
+            {
+                "id": "us7000u6dw",
+                "magnitud": 4.7,
+                "lugar": "92 km SE of Gul’cha, Kyrgyzstan",
+                "fecha_evento": "2026-12-15 18:54:11",
+                "latitud": 39.6885,
+                "longitud": 74.1655,
+                "profundidad_km": 10
+            },
+            {
+                "id": "pr71541618",
+                "magnitud": 3.18,
+                "lugar": "51 km N of Loíza, Puerto Rico",
+                "fecha_evento": "2026-12-15 18:06:19",
+                "latitud": 18.8993333333333,
+                "longitud": -65.909,
+                "profundidad_km": 22.87
+            },
+            {
+                "id": "us7000u6dl",
+                "magnitud": 4.8,
+                "lugar": "Bonin Islands, Japan region",
+                "fecha_evento": "2026-12-15 17:52:06",
+                "latitud": 28.5992,
+                "longitud": 142.6265,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u6dj",
+                "magnitud": 4.5,
+                "lugar": "48 km SE of Boyuibe, Bolivia",
+                "fecha_evento": "2026-12-15 17:50:56",
+                "latitud": -20.7411,
+                "longitud": -62.9573,
+                "profundidad_km": 556.13
+            },
+            {
+                "id": "us7000u6e7",
+                "magnitud": 2.6,
+                "lugar": "9 km NW of Guffey, Colorado",
+                "fecha_evento": "2026-12-15 17:36:00",
+                "latitud": 38.8214,
+                "longitud": -105.59,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us7000u6ca",
+                "magnitud": 4.5,
+                "lugar": "40 km W of Palaióchora, Greece",
+                "fecha_evento": "2026-12-15 15:26:45",
+                "latitud": 35.2901,
+                "longitud": 23.2459,
+                "profundidad_km": 48.9
+            },
+            {
+                "id": "us7000u6bw",
+                "magnitud": 5.2,
+                "lugar": "South Sandwich Islands region",
+                "fecha_evento": "2026-12-15 14:11:57",
+                "latitud": -60.2123,
+                "longitud": -27.3185,
+                "profundidad_km": 113.689
+            },
+            {
+                "id": "us7000u6bu",
+                "magnitud": 4.9,
+                "lugar": "271 km SSW of Pagar Alam, Indonesia",
+                "fecha_evento": "2026-12-15 14:05:26",
+                "latitud": -6.2893,
+                "longitud": 102.2964,
+                "profundidad_km": 10
+            },
+            {
+                "id": "hv75085072",
+                "magnitud": 2.96,
+                "lugar": "12 km WNW of Kalaoa, Hawaii",
+                "fecha_evento": "2026-12-15 13:40:26",
+                "latitud": 19.7793333333333,
+                "longitud": -156.090833333333,
+                "profundidad_km": 11.15
+            },
+            {
+                "id": "us7000u6br",
+                "magnitud": 4.9,
+                "lugar": "3 km WNW of Nuing, Philippines",
+                "fecha_evento": "2026-12-15 13:11:51",
+                "latitud": 5.6486,
+                "longitud": 125.4073,
+                "profundidad_km": 53.597
+            },
+            {
+                "id": "us7000u6bq",
+                "magnitud": 4.7,
+                "lugar": "6 km NW of Sarangani, Philippines",
+                "fecha_evento": "2026-12-15 13:01:21",
+                "latitud": 5.446,
+                "longitud": 125.4266,
+                "profundidad_km": 10.769
+            },
+            {
+                "id": "us7000u6bi",
+                "magnitud": 3,
+                "lugar": "23 km ENE of Golfo de Santa Clara, Mexico",
+                "fecha_evento": "2026-12-15 12:18:42",
+                "latitud": 31.7744,
+                "longitud": -114.2734,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026ytsfso",
+                "magnitud": 3.9,
+                "lugar": "144 km S of False Pass, Alaska",
+                "fecha_evento": "2026-12-15 12:18:05",
+                "latitud": 53.555,
+                "longitud": -163.289,
+                "profundidad_km": 5.9
+            },
+            {
+                "id": "aka2026ytqitw",
+                "magnitud": 3.2,
+                "lugar": "10 km SE of Deering, Alaska",
+                "fecha_evento": "2026-12-15 11:21:24",
+                "latitud": 66.014,
+                "longitud": -162.548,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us7000u6b8",
+                "magnitud": 4,
+                "lugar": "226 km W of Port McNeill, Canada",
+                "fecha_evento": "2026-12-15 11:21:21",
+                "latitud": 50.6721,
+                "longitud": -130.2837,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u6ay",
+                "magnitud": 4.3,
+                "lugar": "42 km SSE of Adak, Alaska",
+                "fecha_evento": "2026-12-15 09:51:31",
+                "latitud": 51.5043,
+                "longitud": -176.4916,
+                "profundidad_km": 52.078
+            },
+            {
+                "id": "aka2026ytmikp",
+                "magnitud": 2.5,
+                "lugar": "27 km SW of Anchor Point, Alaska",
+                "fecha_evento": "2026-12-15 09:21:12",
+                "latitud": 59.612,
+                "longitud": -152.185,
+                "profundidad_km": 71.6
+            },
+            {
+                "id": "us7000u6ai",
+                "magnitud": 3.1,
+                "lugar": "8 km N of Guffey, Colorado",
+                "fecha_evento": "2026-12-15 08:58:50",
+                "latitud": 38.83,
+                "longitud": -105.5298,
+                "profundidad_km": 5
+            },
+            {
+                "id": "aka2026ytljwi",
+                "magnitud": 2.5,
+                "lugar": "45 km ENE of Pedro Bay, Alaska",
+                "fecha_evento": "2026-12-15 08:52:55",
+                "latitud": 59.892,
+                "longitud": -153.317,
+                "profundidad_km": 150.5
+            },
+            {
+                "id": "us7000u6ac",
+                "magnitud": 4.8,
+                "lugar": "48 km E of Ossora, Russia",
+                "fecha_evento": "2026-12-15 08:08:11",
+                "latitud": 59.2538,
+                "longitud": 163.9162,
+                "profundidad_km": 27.735
+            },
+            {
+                "id": "us7000u6a6",
+                "magnitud": 4.6,
+                "lugar": "97 km WSW of Abra Pampa, Argentina",
+                "fecha_evento": "2026-12-15 06:43:48",
+                "latitud": -22.9821,
+                "longitud": -66.6082,
+                "profundidad_km": 235.282
+            },
+            {
+                "id": "us7000u6a3",
+                "magnitud": 5.3,
+                "lugar": "52 km ENE of Ossora, Russia",
+                "fecha_evento": "2026-12-15 06:21:57",
+                "latitud": 59.3804,
+                "longitud": 163.9549,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u69t",
+                "magnitud": 4.7,
+                "lugar": "125 km WNW of Ternate, Indonesia",
+                "fecha_evento": "2026-12-15 05:15:06",
+                "latitud": 1.2987,
+                "longitud": 126.378,
+                "profundidad_km": 39.524
+            },
+            {
+                "id": "us7000u69m",
+                "magnitud": 4.3,
+                "lugar": "27 km N of Murghob, Tajikistan",
+                "fecha_evento": "2026-12-15 04:55:38",
+                "latitud": 38.4143,
+                "longitud": 73.9144,
+                "profundidad_km": 142.531
+            },
+            {
+                "id": "nc75478421",
+                "magnitud": 2.49,
+                "lugar": "7 km N of Avenal, CA",
+                "fecha_evento": "2026-12-15 03:38:57",
+                "latitud": 36.0691680908203,
+                "longitud": -120.129837036133,
+                "profundidad_km": 8.22000026702881
+            }
+        ]
     }
 ]
