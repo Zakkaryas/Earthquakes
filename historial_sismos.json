@@ -77211,5 +77211,22 @@
                 "profundidad_km": 13.121
             }
         ]
+    },
+    {
+        "fecha_consulta": "2026-12-18 13:43:18",
+        "periodo_desde": "2026-12-18 13:36:36",
+        "periodo_hasta": "2026-12-18 13:43:18",
+        "total_sismos_nuevos": 1,
+        "sismos": [
+            {
+                "id": "nc75480151",
+                "magnitud": 2.54,
+                "lugar": "9 km ESE of Lopez Point, CA",
+                "fecha_evento": "2026-12-18 13:39:45",
+                "latitud": 35.9953346252441,
+                "longitud": -121.475166320801,
+                "profundidad_km": 7.59000015258789
+            }
+        ]
     }
 ]
