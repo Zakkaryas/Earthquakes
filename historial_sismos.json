@@ -78674,5 +78674,319 @@
         "periodo_hasta": "2026-12-22 14:52:47",
         "total_sismos_nuevos": 0,
         "sismos": []
+    },
+    {
+        "fecha_consulta": "2026-12-23 14:37:48",
+        "periodo_desde": "2026-12-22 14:52:47",
+        "periodo_hasta": "2026-12-23 14:37:48",
+        "total_sismos_nuevos": 34,
+        "sismos": [
+            {
+                "id": "aka2026zipglz",
+                "magnitud": 2.9,
+                "lugar": "60 km N of Petersville, Alaska",
+                "fecha_evento": "2026-12-23 13:43:38",
+                "latitud": 63.029,
+                "longitud": -150.549,
+                "profundidad_km": 113.9
+            },
+            {
+                "id": "us7000u82u",
+                "magnitud": 5,
+                "lugar": "north of Svalbard",
+                "fecha_evento": "2026-12-23 13:06:54",
+                "latitud": 86.0119,
+                "longitud": 29.3635,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026zinzdg",
+                "magnitud": 2.5,
+                "lugar": "48 km NNE of Chase, Alaska",
+                "fecha_evento": "2026-12-23 13:06:22",
+                "latitud": 62.823,
+                "longitud": -149.629,
+                "profundidad_km": 79.7
+            },
+            {
+                "id": "aka2026zimizu",
+                "magnitud": 2.5,
+                "lugar": "69 km WSW of Akhiok, Alaska",
+                "fecha_evento": "2026-12-23 12:16:35",
+                "latitud": 56.672,
+                "longitud": -155.203,
+                "profundidad_km": 5
+            },
+            {
+                "id": "aka2026zimagz",
+                "magnitud": 2.7,
+                "lugar": "19 km ESE of Glacier View, Alaska",
+                "fecha_evento": "2026-12-23 12:06:33",
+                "latitud": 61.746,
+                "longitud": -147.31,
+                "profundidad_km": 18
+            },
+            {
+                "id": "us7000u82k",
+                "magnitud": 4.5,
+                "lugar": "33 km NE of Okhotsk, Russia",
+                "fecha_evento": "2026-12-23 12:02:52",
+                "latitud": 59.5424,
+                "longitud": 143.6868,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026zikkmn",
+                "magnitud": 2.7,
+                "lugar": "15 km S of Point Possession, Alaska",
+                "fecha_evento": "2026-12-23 11:18:41",
+                "latitud": 60.788,
+                "longitud": -150.637,
+                "profundidad_km": 0.4
+            },
+            {
+                "id": "hv75088367",
+                "magnitud": 2.47,
+                "lugar": "9 km E of Pāhala, Hawaii",
+                "fecha_evento": "2026-12-23 10:21:37",
+                "latitud": 19.200834274292,
+                "longitud": -155.384994506836,
+                "profundidad_km": 30.9699993133545
+            },
+            {
+                "id": "nc75482781",
+                "magnitud": 3.37,
+                "lugar": "3 km NE of San Ramon, CA",
+                "fecha_evento": "2026-12-23 10:02:57",
+                "latitud": 37.7970008850098,
+                "longitud": -121.951667785645,
+                "profundidad_km": 9.39999961853027
+            },
+            {
+                "id": "us7000u821",
+                "magnitud": 4.3,
+                "lugar": "262 km ENE of Lospalos, Timor Leste",
+                "fecha_evento": "2026-12-23 09:26:30",
+                "latitud": -7.2727,
+                "longitud": 129.0201,
+                "profundidad_km": 156.694
+            },
+            {
+                "id": "us7000u820",
+                "magnitud": 4.6,
+                "lugar": "99 km E of La Tirana, Chile",
+                "fecha_evento": "2026-12-23 09:11:12",
+                "latitud": -20.3034,
+                "longitud": -68.7062,
+                "profundidad_km": 122.837
+            },
+            {
+                "id": "nc75482731",
+                "magnitud": 3.08,
+                "lugar": "3 km ENE of San Ramon, CA",
+                "fecha_evento": "2026-12-23 08:41:53",
+                "latitud": 37.7924995422363,
+                "longitud": -121.952667236328,
+                "profundidad_km": 8.25
+            },
+            {
+                "id": "aka2026ziesxi",
+                "magnitud": 2.5,
+                "lugar": "48 km WNW of Nanwalek, Alaska",
+                "fecha_evento": "2026-12-23 08:28:05",
+                "latitud": 59.446,
+                "longitud": -152.748,
+                "profundidad_km": 93.8
+            },
+            {
+                "id": "us7000u81e",
+                "magnitud": 4.9,
+                "lugar": "south of the Fiji Islands",
+                "fecha_evento": "2026-12-23 07:10:52",
+                "latitud": -23.7772,
+                "longitud": 179.9064,
+                "profundidad_km": 521.751
+            },
+            {
+                "id": "nc75482696",
+                "magnitud": 2.65,
+                "lugar": "17 km W of Bridgeport, CA",
+                "fecha_evento": "2026-12-23 06:42:34",
+                "latitud": 38.2509994506836,
+                "longitud": -119.423500061035,
+                "profundidad_km": 10.3400001525879
+            },
+            {
+                "id": "aka2026zhzerx",
+                "magnitud": 2.6,
+                "lugar": "44 km WSW of Cantwell, Alaska",
+                "fecha_evento": "2026-12-23 05:42:25",
+                "latitud": 63.241,
+                "longitud": -149.779,
+                "profundidad_km": 87.7
+            },
+            {
+                "id": "aka2026zhyvtu",
+                "magnitud": 2.7,
+                "lugar": "29 km SSE of Denali National Park, Alaska",
+                "fecha_evento": "2026-12-23 05:31:30",
+                "latitud": 63.291,
+                "longitud": -151.525,
+                "profundidad_km": 11.8
+            },
+            {
+                "id": "aka2026zhwxgg",
+                "magnitud": 2.5,
+                "lugar": "49 km SSE of Glacier View, Alaska",
+                "fecha_evento": "2026-12-23 04:33:19",
+                "latitud": 61.381,
+                "longitud": -147.409,
+                "profundidad_km": 17.6
+            },
+            {
+                "id": "us7000u80r",
+                "magnitud": 4.2,
+                "lugar": "Bonin Islands, Japan region",
+                "fecha_evento": "2026-12-23 03:07:58",
+                "latitud": 27.8918,
+                "longitud": 139.7224,
+                "profundidad_km": 467.245
+            },
+            {
+                "id": "nc75482491",
+                "magnitud": 2.67,
+                "lugar": "16 km NW of Pinnacles, CA",
+                "fecha_evento": "2026-12-23 01:49:18",
+                "latitud": 36.6295013427734,
+                "longitud": -121.275497436523,
+                "profundidad_km": 6.11999988555908
+            },
+            {
+                "id": "aka2026zhpvpw",
+                "magnitud": 2.7,
+                "lugar": "90 km NNW of Aleneva, Alaska",
+                "fecha_evento": "2026-12-23 01:01:26",
+                "latitud": 58.776,
+                "longitud": -153.659,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us7000u804",
+                "magnitud": 4.7,
+                "lugar": "7 km SE of El Cacao, Panama",
+                "fecha_evento": "2026-12-23 00:45:13",
+                "latitud": 7.406,
+                "longitud": -80.3572,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u7zv",
+                "magnitud": 4.7,
+                "lugar": "62 km NW of Abra Pampa, Argentina",
+                "fecha_evento": "2026-12-23 00:05:05",
+                "latitud": -22.3661,
+                "longitud": -66.1691,
+                "profundidad_km": 266.679
+            },
+            {
+                "id": "nc75482216",
+                "magnitud": 3.74,
+                "lugar": "2 km ENE of San Ramon, CA",
+                "fecha_evento": "2026-12-22 23:23:33",
+                "latitud": 37.789,
+                "longitud": -121.960166666667,
+                "profundidad_km": 9.39
+            },
+            {
+                "id": "aka2026zhiamk",
+                "magnitud": 3.2,
+                "lugar": "11 km W of Houston, Alaska",
+                "fecha_evento": "2026-12-22 21:07:11",
+                "latitud": 61.627,
+                "longitud": -150.029,
+                "profundidad_km": 54.9
+            },
+            {
+                "id": "us7000u7y9",
+                "magnitud": 4.2,
+                "lugar": "155 km W of Port Orford, Oregon",
+                "fecha_evento": "2026-12-22 20:39:53",
+                "latitud": 42.4938,
+                "longitud": -126.3616,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u7y7",
+                "magnitud": 5.2,
+                "lugar": "229 km SE of Hihifo, Tonga",
+                "fecha_evento": "2026-12-22 20:21:08",
+                "latitud": -17.2391,
+                "longitud": -172.1082,
+                "profundidad_km": 10
+            },
+            {
+                "id": "nc75482091",
+                "magnitud": 2.65,
+                "lugar": "3 km NE of San Ramon, CA",
+                "fecha_evento": "2026-12-22 19:56:35",
+                "latitud": 37.7958335876465,
+                "longitud": -121.949333190918,
+                "profundidad_km": 7.73999977111816
+            },
+            {
+                "id": "us7000u7y1",
+                "magnitud": 4.7,
+                "lugar": "152 km WSW of Santa Genoveva de Docordó, Colombia",
+                "fecha_evento": "2026-12-22 19:55:01",
+                "latitud": 3.902,
+                "longitud": -78.6952,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u7xj",
+                "magnitud": 5.4,
+                "lugar": "120 km S of Akureyri, Iceland",
+                "fecha_evento": "2026-12-22 17:43:31",
+                "latitud": 64.6137,
+                "longitud": -17.7905,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u7x8",
+                "magnitud": 4.6,
+                "lugar": "Carlsberg Ridge",
+                "fecha_evento": "2026-12-22 16:37:59",
+                "latitud": -1.3491,
+                "longitud": 67.6018,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u7x6",
+                "magnitud": 4.8,
+                "lugar": "2 km WNW of Agrón, Spain",
+                "fecha_evento": "2026-12-22 16:32:35",
+                "latitud": 37.0406,
+                "longitud": -3.8537,
+                "profundidad_km": 7.412
+            },
+            {
+                "id": "aka2026zgwbbz",
+                "magnitud": 3,
+                "lugar": "165 km SE of Perryville, Alaska",
+                "fecha_evento": "2026-12-22 15:08:05",
+                "latitud": 54.807,
+                "longitud": -157.387,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us7000u7w9",
+                "magnitud": 4.5,
+                "lugar": "46 km SW of Kandrian, Papua New Guinea",
+                "fecha_evento": "2026-12-22 15:00:29",
+                "latitud": -6.5535,
+                "longitud": 149.3026,
+                "profundidad_km": 68.056
+            }
+        ]
     }
 ]
