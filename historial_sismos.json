@@ -81236,5 +81236,265 @@
         "periodo_hasta": "2026-12-29 15:41:15",
         "total_sismos_nuevos": 0,
         "sismos": []
+    },
+    {
+        "fecha_consulta": "2026-12-30 14:51:37",
+        "periodo_desde": "2026-12-29 15:41:15",
+        "periodo_hasta": "2026-12-30 14:51:37",
+        "total_sismos_nuevos": 28,
+        "sismos": [
+            {
+                "id": "aka2026zvmqrr",
+                "magnitud": 3.1,
+                "lugar": "63 km W of Karluk, Alaska",
+                "fecha_evento": "2026-12-30 13:20:49",
+                "latitud": 57.635,
+                "longitud": -155.502,
+                "profundidad_km": 80
+            },
+            {
+                "id": "us7000u9d2",
+                "magnitud": 6,
+                "lugar": "50 km WNW of San Antonio de los Cobres, Argentina",
+                "fecha_evento": "2026-12-30 13:08:41",
+                "latitud": -23.9806,
+                "longitud": -66.7402,
+                "profundidad_km": 186.875
+            },
+            {
+                "id": "nc75485781",
+                "magnitud": 2.54,
+                "lugar": "11 km NNW of Laytonville, CA",
+                "fecha_evento": "2026-12-30 12:59:04",
+                "latitud": 39.783332824707,
+                "longitud": -123.532333374023,
+                "profundidad_km": 2.72000002861023
+            },
+            {
+                "id": "us7000u9cf",
+                "magnitud": 4.2,
+                "lugar": "3 km ENE of Shëngjin, Albania",
+                "fecha_evento": "2026-12-30 10:22:08",
+                "latitud": 41.8311,
+                "longitud": 19.6341,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026zvezsb",
+                "magnitud": 2.7,
+                "lugar": "21 km S of Sunrise, Alaska",
+                "fecha_evento": "2026-12-30 09:31:21",
+                "latitud": 60.694,
+                "longitud": -149.399,
+                "profundidad_km": 23.3
+            },
+            {
+                "id": "us7000u9c7",
+                "magnitud": 4.1,
+                "lugar": "Kermadec Islands region",
+                "fecha_evento": "2026-12-30 09:29:53",
+                "latitud": -31.6097,
+                "longitud": 179.3274,
+                "profundidad_km": 448.679
+            },
+            {
+                "id": "pr71542528",
+                "magnitud": 3.19,
+                "lugar": "0 km NNE of Guánica, Puerto Rico",
+                "fecha_evento": "2026-12-30 08:43:08",
+                "latitud": 17.9775,
+                "longitud": -66.9055,
+                "profundidad_km": 12.15
+            },
+            {
+                "id": "us7000u9bj",
+                "magnitud": 4.2,
+                "lugar": "28 km WNW of Fry, Greece",
+                "fecha_evento": "2026-12-30 06:25:43",
+                "latitud": 35.4684,
+                "longitud": 26.6123,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2026zuvyut",
+                "magnitud": 2.9,
+                "lugar": "59 km WNW of Aleneva, Alaska",
+                "fecha_evento": "2026-12-30 05:00:24",
+                "latitud": 58.301,
+                "longitud": -153.817,
+                "profundidad_km": 71.7
+            },
+            {
+                "id": "us7000u9ay",
+                "magnitud": 5.1,
+                "lugar": "88 km S of Lata, Solomon Islands",
+                "fecha_evento": "2026-12-30 04:22:47",
+                "latitud": -11.523,
+                "longitud": 165.6935,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u9an",
+                "magnitud": 5,
+                "lugar": "West Chile Rise",
+                "fecha_evento": "2026-12-30 03:48:10",
+                "latitud": -40.9735,
+                "longitud": -86.1878,
+                "profundidad_km": 10
+            },
+            {
+                "id": "nc75485641",
+                "magnitud": 2.78,
+                "lugar": "3 km NE of San Ramon, CA",
+                "fecha_evento": "2026-12-30 03:42:20",
+                "latitud": 37.7971649169922,
+                "longitud": -121.950164794922,
+                "profundidad_km": 8.44999980926514
+            },
+            {
+                "id": "nc75485636",
+                "magnitud": 2.87,
+                "lugar": "3 km ENE of San Ramon, CA",
+                "fecha_evento": "2026-12-30 03:42:14",
+                "latitud": 37.7946662902832,
+                "longitud": -121.949165344238,
+                "profundidad_km": 8.17000007629395
+            },
+            {
+                "id": "aka2026zusrpj",
+                "magnitud": 3.3,
+                "lugar": "290 km ESE of Attu Station, Alaska",
+                "fecha_evento": "2026-12-30 03:22:10",
+                "latitud": 51.823,
+                "longitud": 177.102,
+                "profundidad_km": 3.8
+            },
+            {
+                "id": "us7000u9aq",
+                "magnitud": 3.1,
+                "lugar": "63 km NE of Cold Bay, Alaska",
+                "fecha_evento": "2026-12-30 02:55:39",
+                "latitud": 55.6434,
+                "longitud": -162.1171,
+                "profundidad_km": 175.371
+            },
+            {
+                "id": "us7000u9b0",
+                "magnitud": 3,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2026-12-30 02:47:32",
+                "latitud": 51.8032,
+                "longitud": 177.2761,
+                "profundidad_km": 10.043
+            },
+            {
+                "id": "us7000u9ah",
+                "magnitud": 5.1,
+                "lugar": "13 km SSE of Aomori, Japan",
+                "fecha_evento": "2026-12-30 02:14:09",
+                "latitud": 40.7188,
+                "longitud": 140.8193,
+                "profundidad_km": 10.321
+            },
+            {
+                "id": "pr71542503",
+                "magnitud": 3.03,
+                "lugar": "1 km S of Guánica, Puerto Rico",
+                "fecha_evento": "2026-12-30 01:26:41",
+                "latitud": 17.9606666666667,
+                "longitud": -66.9081666666667,
+                "profundidad_km": 13.82
+            },
+            {
+                "id": "aka2026zuotbs",
+                "magnitud": 2.6,
+                "lugar": "62 km WNW of Ninilchik, Alaska",
+                "fecha_evento": "2026-12-30 01:23:59",
+                "latitud": 60.34,
+                "longitud": -152.629,
+                "profundidad_km": 117.1
+            },
+            {
+                "id": "pr71542488",
+                "magnitud": 2.5,
+                "lugar": "4 km SSE of Indios, Puerto Rico",
+                "fecha_evento": "2026-12-29 23:55:54",
+                "latitud": 17.9563333333333,
+                "longitud": -66.797,
+                "profundidad_km": 8.81
+            },
+            {
+                "id": "pr71542453",
+                "magnitud": 2.86,
+                "lugar": "0 km NNW of Guánica, Puerto Rico",
+                "fecha_evento": "2026-12-29 23:39:51",
+                "latitud": 17.9778333333333,
+                "longitud": -66.9101666666667,
+                "profundidad_km": 13.72
+            },
+            {
+                "id": "us7000u99t",
+                "magnitud": 4.9,
+                "lugar": "South Sandwich Islands region",
+                "fecha_evento": "2026-12-29 23:12:44",
+                "latitud": -60.7182,
+                "longitud": -25.9346,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u99p",
+                "magnitud": 4.4,
+                "lugar": "248 km NW of Tobelo, Indonesia",
+                "fecha_evento": "2026-12-29 22:40:50",
+                "latitud": 3.3405,
+                "longitud": 126.4474,
+                "profundidad_km": 73.396
+            },
+            {
+                "id": "nc75485551",
+                "magnitud": 2.45,
+                "lugar": "11 km NNW of Hollister, CA",
+                "fecha_evento": "2026-12-29 19:47:27",
+                "latitud": 36.9446678161621,
+                "longitud": -121.436996459961,
+                "profundidad_km": 3.19000005722046
+            },
+            {
+                "id": "us7000u98q",
+                "magnitud": 4.3,
+                "lugar": "south of the Fiji Islands",
+                "fecha_evento": "2026-12-29 19:21:33",
+                "latitud": -24.9924,
+                "longitud": -179.0639,
+                "profundidad_km": 424.851
+            },
+            {
+                "id": "us7000u983",
+                "magnitud": 5,
+                "lugar": "103 km W of Lata, Solomon Islands",
+                "fecha_evento": "2026-12-29 17:01:53",
+                "latitud": -10.6589,
+                "longitud": 164.8563,
+                "profundidad_km": 77.242
+            },
+            {
+                "id": "aka2026ztwtsy",
+                "magnitud": 3.1,
+                "lugar": "67 km SE of Yakutat, Alaska",
+                "fecha_evento": "2026-12-29 16:24:55",
+                "latitud": 59.182,
+                "longitud": -138.769,
+                "profundidad_km": 1
+            },
+            {
+                "id": "us7000u97x",
+                "magnitud": 4.5,
+                "lugar": "Bonin Islands, Japan region",
+                "fecha_evento": "2026-12-29 16:03:36",
+                "latitud": 27.4162,
+                "longitud": 142.87,
+                "profundidad_km": 10
+            }
+        ]
     }
 ]
