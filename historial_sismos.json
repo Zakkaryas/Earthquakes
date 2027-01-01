@@ -82489,5 +82489,12 @@
                 "profundidad_km": 17.8
             }
         ]
+    },
+    {
+        "fecha_consulta": "2027-01-01 15:41:11",
+        "periodo_desde": "2027-01-01 15:33:05",
+        "periodo_hasta": "2027-01-01 15:41:11",
+        "total_sismos_nuevos": 0,
+        "sismos": []
     }
 ]
