@@ -82496,5 +82496,355 @@
         "periodo_hasta": "2027-01-01 15:41:11",
         "total_sismos_nuevos": 0,
         "sismos": []
+    },
+    {
+        "fecha_consulta": "2027-01-02 14:14:21",
+        "periodo_desde": "2027-01-01 15:41:11",
+        "periodo_hasta": "2027-01-02 14:14:21",
+        "total_sismos_nuevos": 38,
+        "sismos": [
+            {
+                "id": "ci41383023",
+                "magnitud": 2.57,
+                "lugar": "14 km N of Warner Springs, CA",
+                "fecha_evento": "2027-01-02 13:47:50",
+                "latitud": 33.40767,
+                "longitud": -116.65817,
+                "profundidad_km": 5.39
+            },
+            {
+                "id": "aka2027acwlva",
+                "magnitud": 2.6,
+                "lugar": "8 km NE of Nikiski, Alaska",
+                "fecha_evento": "2027-01-02 13:12:55",
+                "latitud": 60.743,
+                "longitud": -151.184,
+                "profundidad_km": 64.7
+            },
+            {
+                "id": "pr71542818",
+                "magnitud": 2.68,
+                "lugar": "13 km NW of Puerto Real, Puerto Rico",
+                "fecha_evento": "2027-01-02 13:03:33",
+                "latitud": 18.1666666666667,
+                "longitud": -67.2681666666667,
+                "profundidad_km": 14.61
+            },
+            {
+                "id": "nc75487036",
+                "magnitud": 2.58,
+                "lugar": "11 km N of Bay Point, CA",
+                "fecha_evento": "2027-01-02 09:25:34",
+                "latitud": 38.128833770752,
+                "longitud": -121.960502624512,
+                "profundidad_km": 22.8600006103516
+            },
+            {
+                "id": "us7000u9v6",
+                "magnitud": 4.9,
+                "lugar": "13 km W of Pataypampa, Peru",
+                "fecha_evento": "2027-01-02 08:59:41",
+                "latitud": -14.1954,
+                "longitud": -72.7933,
+                "profundidad_km": 94.134
+            },
+            {
+                "id": "aka2027acntvc",
+                "magnitud": 2.7,
+                "lugar": "58 km E of Chenega, Alaska",
+                "fecha_evento": "2027-01-02 08:51:57",
+                "latitud": 60.113,
+                "longitud": -146.967,
+                "profundidad_km": 19.9
+            },
+            {
+                "id": "us7000u9v9",
+                "magnitud": 4.6,
+                "lugar": "Southwest Indian Ridge",
+                "fecha_evento": "2027-01-02 08:50:52",
+                "latitud": -31.1721,
+                "longitud": 58.4873,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u9v2",
+                "magnitud": 4.6,
+                "lugar": "Southwest Indian Ridge",
+                "fecha_evento": "2027-01-02 08:48:07",
+                "latitud": -31.1345,
+                "longitud": 58.4647,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u9ux",
+                "magnitud": 4.1,
+                "lugar": "153 km SSE of Shima, Japan",
+                "fecha_evento": "2027-01-02 08:02:35",
+                "latitud": 33.1751,
+                "longitud": 137.7308,
+                "profundidad_km": 336.051
+            },
+            {
+                "id": "us7000u9uw",
+                "magnitud": 4.1,
+                "lugar": "6 km NE of Salisbury, Dominica",
+                "fecha_evento": "2027-01-02 07:41:26",
+                "latitud": 15.4681,
+                "longitud": -61.3897,
+                "profundidad_km": 146.105
+            },
+            {
+                "id": "aka2027acjwhi",
+                "magnitud": 2.8,
+                "lugar": "47 km SSE of Perryville, Alaska",
+                "fecha_evento": "2027-01-02 06:54:56",
+                "latitud": 55.49,
+                "longitud": -158.987,
+                "profundidad_km": 53.6
+            },
+            {
+                "id": "nn00928733",
+                "magnitud": 3.75,
+                "lugar": "13 km NE of Walker Lake, Nevada",
+                "fecha_evento": "2027-01-02 06:38:09",
+                "latitud": 38.7227,
+                "longitud": -118.629,
+                "profundidad_km": 6.2933
+            },
+            {
+                "id": "us7000u9uk",
+                "magnitud": 2.9,
+                "lugar": "229 km SE of Chiniak, Alaska",
+                "fecha_evento": "2027-01-02 05:47:48",
+                "latitud": 56.077,
+                "longitud": -149.7694,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u9ue",
+                "magnitud": 4.6,
+                "lugar": "203 km S of Burica, Panama",
+                "fecha_evento": "2027-01-02 05:03:53",
+                "latitud": 6.1973,
+                "longitud": -82.7056,
+                "profundidad_km": 10
+            },
+            {
+                "id": "us7000u9uc",
+                "magnitud": 5.1,
+                "lugar": "Southwest Indian Ridge",
+                "fecha_evento": "2027-01-02 04:35:58",
+                "latitud": -31.2736,
+                "longitud": 58.4697,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2027acasch",
+                "magnitud": 3.5,
+                "lugar": "112 km ESE of Yakutat, Alaska",
+                "fecha_evento": "2027-01-02 02:20:37",
+                "latitud": 59.01,
+                "longitud": -138.05,
+                "profundidad_km": 5
+            },
+            {
+                "id": "us7000u9tz",
+                "magnitud": 4.9,
+                "lugar": "19 km NNE of Nanxi, China",
+                "fecha_evento": "2027-01-01 23:45:11",
+                "latitud": 28.9925,
+                "longitud": 105.0858,
+                "profundidad_km": 10
+            },
+            {
+                "id": "aka2027abvead",
+                "magnitud": 2.7,
+                "lugar": "72 km SE of Denali National Park, Alaska",
+                "fecha_evento": "2027-01-01 23:33:59",
+                "latitud": 63.167,
+                "longitud": -150.541,
+                "profundidad_km": 118.3
+            },
+            {
+                "id": "ci41382863",
+                "magnitud": 2.96,
+                "lugar": "8 km WSW of Hermosa Beach, CA",
+                "fecha_evento": "2027-01-01 22:45:01",
+                "latitud": 33.84233,
+                "longitud": -118.47967,
+                "profundidad_km": 9.84
+            },
+            {
+                "id": "pr71542788",
+                "magnitud": 3.07,
+                "lugar": "106 km N of Suárez, Puerto Rico",
+                "fecha_evento": "2027-01-01 22:44:09",
+                "latitud": 19.3895,
+                "longitud": -65.7888333333333,
+                "profundidad_km": 37.29
+            },
+            {
+                "id": "us7000u9tn",
+                "magnitud": 5.4,
+                "lugar": "80 km WNW of Kirakira, Solomon Islands",
+                "fecha_evento": "2027-01-01 22:43:33",
+                "latitud": -10.2383,
+                "longitud": 161.2215,
+                "profundidad_km": 48.88
+            },
+            {
+                "id": "aka2027abscgk",
+                "magnitud": 3.3,
+                "lugar": "193 km SE of Chignik, Alaska",
+                "fecha_evento": "2027-01-01 22:01:56",
+                "latitud": 55.017,
+                "longitud": -156.309,
+                "profundidad_km": 20
+            },
+            {
+                "id": "us7000u9td",
+                "magnitud": 4.9,
+                "lugar": "202 km NW of Oula Xiuma, China",
+                "fecha_evento": "2027-01-01 21:47:52",
+                "latitud": 35.4575,
+                "longitud": 99.4624,
+                "profundidad_km": 10
+            },
+            {
+                "id": "pr2027001001",
+                "magnitud": 3.86,
+                "lugar": "77 km N of Culebra, Puerto Rico",
+                "fecha_evento": "2027-01-01 21:43:52",
+                "latitud": 19,
+                "longitud": -65.3603,
+                "profundidad_km": 25
+            },
+            {
+                "id": "aka2027abrhlz",
+                "magnitud": 3.9,
+                "lugar": "Rat Islands, Aleutian Islands, Alaska",
+                "fecha_evento": "2027-01-01 21:38:02",
+                "latitud": 51.602,
+                "longitud": 178.378,
+                "profundidad_km": 71.3
+            },
+            {
+                "id": "aka2027abrbuj",
+                "magnitud": 2.8,
+                "lugar": "54 km W of Nanwalek, Alaska",
+                "fecha_evento": "2027-01-01 21:31:38",
+                "latitud": 59.307,
+                "longitud": -152.878,
+                "profundidad_km": 77.9
+            },
+            {
+                "id": "us7000u9t8",
+                "magnitud": 4.5,
+                "lugar": "8 km SSE of Piedecuesta, Colombia",
+                "fecha_evento": "2027-01-01 21:16:51",
+                "latitud": 6.9137,
+                "longitud": -73.0178,
+                "profundidad_km": 142.272
+            },
+            {
+                "id": "aka2027abqlbf",
+                "magnitud": 3.4,
+                "lugar": "98 km S of King Cove, Alaska",
+                "fecha_evento": "2027-01-01 21:12:11",
+                "latitud": 54.174,
+                "longitud": -162.374,
+                "profundidad_km": 4.8
+            },
+            {
+                "id": "us7000u9t3",
+                "magnitud": 4,
+                "lugar": "63 km SW of Yonakuni, Japan",
+                "fecha_evento": "2027-01-01 20:49:30",
+                "latitud": 24.1207,
+                "longitud": 122.5021,
+                "profundidad_km": 42.34
+            },
+            {
+                "id": "us7000u9t0",
+                "magnitud": 5.2,
+                "lugar": "117 km SSE of Pangai, Tonga",
+                "fecha_evento": "2027-01-01 20:35:32",
+                "latitud": -20.7776,
+                "longitud": -173.8909,
+                "profundidad_km": 10
+            },
+            {
+                "id": "pr71542763",
+                "magnitud": 3.13,
+                "lugar": "64 km NNE of Punta Cana, Dominican Republic",
+                "fecha_evento": "2027-01-01 20:29:21",
+                "latitud": 19.0651666666667,
+                "longitud": -68.0665,
+                "profundidad_km": 20.3
+            },
+            {
+                "id": "us7000u9sy",
+                "magnitud": 4.5,
+                "lugar": "9 km N of Coihueco, Chile",
+                "fecha_evento": "2027-01-01 19:55:14",
+                "latitud": -36.5458,
+                "longitud": -71.8433,
+                "profundidad_km": 82.156
+            },
+            {
+                "id": "pr2027001000",
+                "magnitud": 4,
+                "lugar": "78 km N of Culebra, Puerto Rico",
+                "fecha_evento": "2027-01-01 19:53:08",
+                "latitud": 19.014,
+                "longitud": -65.3606,
+                "profundidad_km": 22
+            },
+            {
+                "id": "us7000u9sx",
+                "magnitud": 4.5,
+                "lugar": "92 km SE of Vilyuchinsk, Russia",
+                "fecha_evento": "2027-01-01 19:43:41",
+                "latitud": 52.2598,
+                "longitud": 159.2178,
+                "profundidad_km": 74.549
+            },
+            {
+                "id": "us7000u9si",
+                "magnitud": 4.5,
+                "lugar": "south of the Fiji Islands",
+                "fecha_evento": "2027-01-01 17:39:09",
+                "latitud": -23.5374,
+                "longitud": 179.9625,
+                "profundidad_km": 543.112
+            },
+            {
+                "id": "nc75486671",
+                "magnitud": 2.48,
+                "lugar": "20 km NW of Ferndale, CA",
+                "fecha_evento": "2027-01-01 17:02:22",
+                "latitud": 40.6980018615723,
+                "longitud": -124.438163757324,
+                "profundidad_km": 12.3699998855591
+            },
+            {
+                "id": "nc75486666",
+                "magnitud": 2.46,
+                "lugar": "17 km SW of Toms Place, CA",
+                "fecha_evento": "2027-01-01 16:55:07",
+                "latitud": 37.454833984375,
+                "longitud": -118.81233215332,
+                "profundidad_km": 6.3899998664856
+            },
+            {
+                "id": "aka2027abheul",
+                "magnitud": 2.7,
+                "lugar": "27 km NNE of Point Possession, Alaska",
+                "fecha_evento": "2027-01-01 16:35:07",
+                "latitud": 61.138,
+                "longitud": -150.442,
+                "profundidad_km": 21.9
+            }
+        ]
     }
 ]
